@@ -1,0 +1,77 @@
+{
+  "dispatch": "001",
+  "captured_utc": "2026-12-23T13:17:00Z",
+  "sources": [
+    "https://api.llama.fi/overview/fees",
+    "https://api.hyperliquid.xyz/info"
+  ],
+  "protocols": [
+    {
+      "name": "Lighter LLP",
+      "category": "LP Pool",
+      "change_7d_pct": 420.28,
+      "fees_30d_usd": 1732935,
+      "fees_7d_usd": 477123,
+      "fees_24h_usd": 112891
+    },
+    {
+      "name": "Lighter Perps",
+      "category": "ZK Perp DEX",
+      "change_7d_pct": 103.29,
+      "fees_30d_usd": 5427715,
+      "fees_7d_usd": 1223806,
+      "fees_24h_usd": 250816
+    },
+    {
+      "name": "Ondo Global Markets",
+      "category": "Tokenized RWA",
+      "change_7d_pct": 87.03,
+      "fees_30d_usd": 64173,
+      "fees_7d_usd": 35334,
+      "fees_24h_usd": 6101
+    },
+    {
+      "name": "Hyperliquid Outcomes",
+      "category": "Prediction Markets",
+      "change_7d_pct": 24.21,
+      "fees_30d_usd": 213623,
+      "fees_7d_usd": 43096,
+      "fees_24h_usd": 5818
+    },
+    {
+      "name": "Hyperliquid Perps",
+      "category": "Perp Leader",
+      "change_7d_pct": 15.27,
+      "fees_30d_usd": 112762498,
+      "fees_7d_usd": 21584262,
+      "fees_24h_usd": 4108783
+    },
+    {
+      "name": "Aster Perps",
+      "category": "Perp DEX",
+      "change_7d_pct": 7.76,
+      "fees_30d_usd": 5460761,
+      "fees_7d_usd": 1173036,
+      "fees_24h_usd": 222763
+    },
+    {
+      "name": "edgeX V2",
+      "category": "Perp DEX",
+      "change_7d_pct": -8.85,
+      "fees_30d_usd": 2858746,
+      "fees_7d_usd": 519966,
+      "fees_24h_usd": 70228
+    }
+  ],
+  "hyperliquid_funding_apr_pct": {
+    "BTC": 10.95,
+    "HYPE": 10.95,
+    "ETH": 10.28,
+    "SOL": 2.22
+  },
+  "links": {
+    "telegram": "https://t.me/AlphaHub01/2",
+    "bluesky": "https://bsky.app/profile/alphahub01.bsky.social/post/3n5dyaxoxi52l",
+    "telegraph": "https://telegra.ph/Alpha-Hub-Radar-001--Perp-DEX-Outcomes--RWA-2026-12-23-12-23"
+  }
+}
