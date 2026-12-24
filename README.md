@@ -48,3 +48,5 @@ Yesterday **Lighter LLP** jumped **+420.3%** in 7-day fees. Today it gave back *
 - **Integrity:** Snapshots are stored verbatim as JSON in `/dispatches` with UTC timestamps — both spikes and pullbacks stay in the permanent record.
 
 *Data only. Not financial advice. Always verify figures directly on-chain.*
+
+| **#003** | 2026-12-24 (16:37 UTC) | Mizuho × Ondo ETF MOU, Ondo +152.7%, Base > Solana TVL | [JSON](dispatches/2026-12-24-003.json) · [TG](https://t.me/alphahubdesk/9) · [Bsky](https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5gjgsp4ow2f) · [Dev.to](https://dev.to/alphahubdesk/mizuho-x-ondo-tokenized-japan-etfs-ondo-fees-1527-base-edges-solana-tvl-sol-funding-cools-1ipb) |
