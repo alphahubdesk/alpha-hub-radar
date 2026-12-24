@@ -6,9 +6,9 @@ Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, 
 
 | Channel | Handle / Link | Format |
 | :--- | :--- | :--- |
-| **Telegram** | [@AlphaHub01](https://t.me/AlphaHub01) | Concise daily mobile briefings |
-| **Bluesky** | [@alphahub01.bsky.social](https://bsky.app/profile/alphahub01.bsky.social) | Charts & conversational threads |
-| **Dev.to** | [@alphahub01](https://dev.to/alphahub01) | Full essays & methodology |
+| **Telegram** | [@alphahubdesk](https://t.me/alphahubdesk) | Concise daily mobile briefings |
+| **Bluesky** | [@alphahubdesk.bsky.social](https://bsky.app/profile/alphahubdesk.bsky.social) | Charts & conversational threads |
+| **Dev.to** | [@alphahub01](https://dev.to/alphahubdesk) | Full essays & methodology |
 
 ---
 
@@ -36,8 +36,8 @@ Yesterday **Lighter LLP** jumped **+420.3%** in 7-day fees. Today it gave back *
 
 | # | Date (UTC) | Topic | Data | Read |
 | :--- | :--- | :--- | :--- | :--- |
-| **002** | 2026-12-24 06:01 | Perp DEX cooldown vs. Ondo RWA & HL Outcomes | [`002.json`](./dispatches/2026-12-24-002.json) | [Dev.to](https://dev.to/alphahub01/perp-dex-fees-cooled-off-overnight-ondo-global-markets-1527-and-hl-outcomes-kept-climbing-21c1) · [Bluesky](https://bsky.app/profile/alphahub01.bsky.social/post/3n5ffsz3mn42c) · [Telegram](https://t.me/AlphaHub01/6) |
-| **001** | 2026-12-23 13:17 | Lighter LLP +420% spike, RWA & Outcomes baseline | [`001.json`](./dispatches/2026-12-23-001.json) | [Telegraph](https://telegra.ph/Alpha-Hub-Radar-001--Perp-DEX-Outcomes--RWA-2026-12-23-12-23) · [Bluesky](https://bsky.app/profile/alphahub01.bsky.social/post/3n5dyaxoxi52l) · [Telegram](https://t.me/AlphaHub01/2) |
+| **002** | 2026-12-24 06:01 | Perp DEX cooldown vs. Ondo RWA & HL Outcomes | [`002.json`](./dispatches/2026-12-24-002.json) | [Dev.to](https://dev.to/alphahubdesk/perp-dex-fees-cooled-off-overnight-ondo-global-markets-1527-and-hl-outcomes-kept-climbing-21c1) · [Bluesky](https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ffsz3mn42c) · [Telegram](https://t.me/alphahubdesk/6) |
+| **001** | 2026-12-23 13:17 | Lighter LLP +420% spike, RWA & Outcomes baseline | [`001.json`](./dispatches/2026-12-23-001.json) | [Telegraph](https://telegra.ph/Alpha-Hub-Radar-001--Perp-DEX-Outcomes--RWA-2026-12-23-12-23) · [Bluesky](https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5dyaxoxi52l) · [Telegram](https://t.me/alphahubdesk/2) |
 
 ---
 
