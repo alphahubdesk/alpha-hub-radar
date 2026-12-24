@@ -1,0 +1,77 @@
+{
+  "dispatch": "002",
+  "captured_utc": "2026-12-24T06:01:00Z",
+  "sources": [
+    "https://api.llama.fi/overview/fees",
+    "https://api.hyperliquid.xyz/info"
+  ],
+  "protocols": [
+    {
+      "name": "Ondo Global Markets",
+      "category": "Tokenized RWA",
+      "change_7d_pct": 152.74,
+      "fees_30d_usd": 70254,
+      "fees_7d_usd": 39009,
+      "fees_24h_usd": 6081
+    },
+    {
+      "name": "Hyperliquid Outcomes",
+      "category": "Prediction Markets",
+      "change_7d_pct": 36.07,
+      "fees_30d_usd": 215447,
+      "fees_7d_usd": 45147,
+      "fees_24h_usd": 7737
+    },
+    {
+      "name": "Lighter Perps",
+      "category": "ZK Perp DEX",
+      "change_7d_pct": -5.98,
+      "fees_30d_usd": 5312920,
+      "fees_7d_usd": 1215351,
+      "fees_24h_usd": 133002
+    },
+    {
+      "name": "Hyperliquid Perps",
+      "category": "Perp Leader",
+      "change_7d_pct": -11.05,
+      "fees_30d_usd": 110817780,
+      "fees_7d_usd": 21214934,
+      "fees_24h_usd": 2973504
+    },
+    {
+      "name": "edgeX V2",
+      "category": "Perp DEX",
+      "change_7d_pct": -27.49,
+      "fees_30d_usd": 2809869,
+      "fees_7d_usd": 502394,
+      "fees_24h_usd": 46346
+    },
+    {
+      "name": "Aster Perps",
+      "category": "Perp DEX",
+      "change_7d_pct": -28.45,
+      "fees_30d_usd": 5453253,
+      "fees_7d_usd": 1177829,
+      "fees_24h_usd": 141100
+    },
+    {
+      "name": "Lighter LLP",
+      "category": "LP Pool",
+      "change_7d_pct": -78.04,
+      "fees_30d_usd": 1669418,
+      "fees_7d_usd": 441463,
+      "fees_24h_usd": 10034
+    }
+  ],
+  "hyperliquid_funding_apr_pct": {
+    "BTC": 10.95,
+    "HYPE": 10.95,
+    "ETH": 10.95,
+    "SOL": 4.57
+  },
+  "links": {
+    "devto": "https://dev.to/alphahub01/perp-dex-fees-cooled-off-overnight-ondo-global-markets-1527-and-hl-outcomes-kept-climbing-21c1",
+    "bluesky": "https://bsky.app/profile/alphahub01.bsky.social/post/3n5ffsz3mn42c",
+    "telegram": "https://t.me/AlphaHub01/6"
+  }
+}
