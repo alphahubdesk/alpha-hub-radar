@@ -1,0 +1,145 @@
+{
+  "id": "003",
+  "date": "2026-12-24",
+  "captured_at_utc": "2026-12-24T16:37:00Z",
+  "brand": "Alpha Hub",
+  "handle": "alphahubdesk",
+  "headline": "Mizuho \u00d7 Ondo Tokenized Japanese ETF MOU \u2014 Ondo Fees +152.7%, Base Edges Solana TVL, SOL Funding Cools",
+  "catalyst": {
+    "event": "Ondo Finance \u00d7 Asset Management One (Mizuho Financial Group / Dai-ichi Life Group) MOU",
+    "announced": "2026-12-23",
+    "scope": "Explore tokenizing Japanese ETFs on public blockchains for eligible investors outside US & Japan",
+    "status": "Exploratory MOU; no fund, chain, or launch date selected yet"
+  },
+  "sources": [
+    "https://api.llama.fi/overview/fees",
+    "https://api.llama.fi/v2/chains",
+    "https://api.hyperliquid.xyz/info"
+  ],
+  "fees_usd": [
+    {
+      "protocol": "Ondo Global Markets",
+      "slug": "ondo-global-markets",
+      "category": "RWA",
+      "total24h": 6081,
+      "total7d": 39009,
+      "total30d": 70254,
+      "change_1d_pct": -0.33,
+      "change_7d_pct": 152.74,
+      "change_7dover7d_pct": 121.09
+    },
+    {
+      "protocol": "Hyperliquid Outcomes",
+      "slug": "hyperliquid-outcomes",
+      "category": "Prediction Market",
+      "total24h": 7737,
+      "total7d": 45147,
+      "total30d": 215447,
+      "change_1d_pct": 32.98,
+      "change_7d_pct": 36.07,
+      "change_7dover7d_pct": 3.14
+    },
+    {
+      "protocol": "Lighter Perps",
+      "slug": "lighter-perps",
+      "category": "Derivatives",
+      "total24h": 133002,
+      "total7d": 1215351,
+      "total30d": 5312920,
+      "change_1d_pct": -46.97,
+      "change_7d_pct": -5.98,
+      "change_7dover7d_pct": 77.68
+    },
+    {
+      "protocol": "Hyperliquid Perps",
+      "slug": "hyperliquid-perps",
+      "category": "Derivatives",
+      "total24h": 2973504,
+      "total7d": 21214934,
+      "total30d": 110817780,
+      "change_1d_pct": -27.63,
+      "change_7d_pct": -11.05,
+      "change_7dover7d_pct": 10.77
+    },
+    {
+      "protocol": "Aster Perps",
+      "slug": "aster-perps",
+      "category": "Derivatives",
+      "total24h": 143675,
+      "total7d": 1177829,
+      "total30d": 5453253,
+      "change_1d_pct": -17.35,
+      "change_7d_pct": -27.14,
+      "change_7dover7d_pct": 10.83
+    },
+    {
+      "protocol": "edgeX V2",
+      "slug": "edgex-v2",
+      "category": "Derivatives",
+      "total24h": 46346,
+      "total7d": 502394,
+      "total30d": 2809869,
+      "change_1d_pct": -34.01,
+      "change_7d_pct": -27.49,
+      "change_7dover7d_pct": 56.83
+    },
+    {
+      "protocol": "Lighter LLP",
+      "slug": "lighter-llp",
+      "category": "Derivatives",
+      "total24h": 10034,
+      "total7d": 441463,
+      "total30d": 1669418,
+      "change_1d_pct": -91.11,
+      "change_7d_pct": -78.04,
+      "change_7dover7d_pct": 224.42
+    }
+  ],
+  "chain_tvl_usd_billions": {
+    "Ethereum": 33.453,
+    "Base": 4.172,
+    "Solana": 4.132,
+    "BSC": 3.728,
+    "Hyperliquid L1": 2.324,
+    "Arbitrum": 1.102
+  },
+  "hyperliquid_perps_funding": {
+    "BTC": {
+      "mark_usd": 49779.0,
+      "funding_hr": 1.25e-05,
+      "funding_apr_pct": 10.95,
+      "open_interest_usd_m": 2475.2,
+      "vol_24h_usd_m": 2185.6
+    },
+    "ETH": {
+      "mark_usd": 1581.6,
+      "funding_hr": 1.25e-05,
+      "funding_apr_pct": 10.95,
+      "open_interest_usd_m": 1080.8,
+      "vol_24h_usd_m": 695.6
+    },
+    "HYPE": {
+      "mark_usd": 69.2,
+      "funding_hr": 1.25e-05,
+      "funding_apr_pct": 10.95,
+      "open_interest_usd_m": 1313.3,
+      "vol_24h_usd_m": 317.0
+    },
+    "SOL": {
+      "mark_usd": 61.52,
+      "funding_hr": 1.81e-06,
+      "funding_apr_pct": 1.58,
+      "open_interest_usd_m": 296.6,
+      "vol_24h_usd_m": 115.0
+    }
+  },
+  "assets": {
+    "card_image": "https://api.grove.storage/8fe36ec457fd2f14ebc0213b25ce22968b89ef028f455f58e9ba71e237a7f2a7",
+    "cover_image": "https://api.grove.storage/d7e1bc39dbc45f0868ef290837d768e06b3f87a6f6c558a0be01430c372b3321"
+  },
+  "published_links": {
+    "telegram": "https://t.me/alphahubdesk/9",
+    "bluesky": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5gjgsp4ow2f",
+    "devto": "https://dev.to/alphahubdesk/mizuho-x-ondo-tokenized-japan-etfs-ondo-fees-1527-base-edges-solana-tvl-sol-funding-cools-1ipb"
+  }
+}
