@@ -1,0 +1,159 @@
+{
+  "id": "005",
+  "shift": "evening",
+  "date": "2026-12-25",
+  "captured_at_utc": "2026-12-25T16:10:00Z",
+  "brand": "Alpha Hub",
+  "handle": "alphahubdesk",
+  "headline": "ETH Funding Flips Negative (-1.13% APR), HYPE OI/Vol Spikes to 5.63x, Aster Perps Flips Green (+6.8%)",
+  "sources": [
+    "https://api.llama.fi/overview/fees",
+    "https://api.llama.fi/v2/chains",
+    "https://api.hyperliquid.xyz/info"
+  ],
+  "fees_usd": [
+    {
+      "protocol": "Hyperliquid Outcomes",
+      "slug": "hyperliquid-outcomes",
+      "category": "Prediction Market",
+      "total24h": 8403,
+      "total7d": 47754,
+      "total30d": 217166,
+      "change_1d_pct": 8.61,
+      "change_7d_pct": 44.98,
+      "change_7dover7d_pct": 14.83
+    },
+    {
+      "protocol": "Hyperliquid Spot Orderbook",
+      "slug": "hyperliquid-spot-orderbook",
+      "category": "Dexs",
+      "total24h": 93720,
+      "total7d": 421456,
+      "total30d": 2942750,
+      "change_1d_pct": 44.87,
+      "change_7d_pct": 31.69,
+      "change_7dover7d_pct": 6.77
+    },
+    {
+      "protocol": "Aster Perps",
+      "slug": "aster-perps",
+      "category": "Derivatives",
+      "total24h": 199806,
+      "total7d": 1169114,
+      "total30d": 5457372,
+      "change_1d_pct": -1.08,
+      "change_7d_pct": 6.81,
+      "change_7dover7d_pct": 11.98
+    },
+    {
+      "protocol": "edgeX V2",
+      "slug": "edgex-v2",
+      "category": "Derivatives",
+      "total24h": 67379,
+      "total7d": 497391,
+      "total30d": 2820379,
+      "change_1d_pct": 45.38,
+      "change_7d_pct": -6.91,
+      "change_7dover7d_pct": 45.45
+    },
+    {
+      "protocol": "Lighter Perps",
+      "slug": "lighter-perps",
+      "category": "Derivatives",
+      "total24h": 156014,
+      "total7d": 1197551,
+      "total30d": 5343603,
+      "change_1d_pct": 17.3,
+      "change_7d_pct": -10.24,
+      "change_7dover7d_pct": 58.63
+    },
+    {
+      "protocol": "Hyperliquid Perps",
+      "slug": "hyperliquid-perps",
+      "category": "Derivatives",
+      "total24h": 2995028,
+      "total7d": 20531061,
+      "total30d": 110507181,
+      "change_1d_pct": 0.72,
+      "change_7d_pct": -18.59,
+      "change_7dover7d_pct": 3.82
+    },
+    {
+      "protocol": "Ondo Global Markets",
+      "slug": "ondo-global-markets",
+      "category": "RWA",
+      "total24h": 5599,
+      "total7d": 35113,
+      "total30d": 75853,
+      "change_1d_pct": -7.93,
+      "change_7d_pct": -41.03,
+      "change_7dover7d_pct": 67.54
+    },
+    {
+      "protocol": "Lighter LLP",
+      "slug": "lighter-llp",
+      "category": "Derivatives",
+      "total24h": 23940,
+      "total7d": 411387,
+      "total30d": 1669446,
+      "change_1d_pct": 138.59,
+      "change_7d_pct": -55.68,
+      "change_7dover7d_pct": 127.24
+    }
+  ],
+  "chain_tvl_usd_billions": {
+    "Ethereum": 33.507,
+    "Base": 4.185,
+    "Solana": 4.14,
+    "BSC": 3.721,
+    "Hyperliquid L1": 2.329,
+    "Arbitrum": 1.111
+  },
+  "hyperliquid_perps": {
+    "BTC": {
+      "mark_usd": 49329.0,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 2441.4,
+      "vol_24h_usd_m": 3156.2,
+      "oi_to_vol": 0.77
+    },
+    "ETH": {
+      "mark_usd": 1571.0,
+      "funding_apr_pct": -1.13,
+      "oi_usd_m": 1027.9,
+      "vol_24h_usd_m": 708.2,
+      "oi_to_vol": 1.45
+    },
+    "SOL": {
+      "mark_usd": 60.82,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 296.1,
+      "vol_24h_usd_m": 177.2,
+      "oi_to_vol": 1.67
+    },
+    "HYPE": {
+      "mark_usd": 68.71,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 1301.1,
+      "vol_24h_usd_m": 231.2,
+      "oi_to_vol": 5.63
+    }
+  },
+  "assets": {
+    "card_image": "https://api.grove.storage/a3af7ce812a381c7e5e8e376f07146a98f4205046fd2ef9f4938a83df138700d",
+    "seo_cover": "https://api.grove.storage/1692cfc722c189e2ecb9255eb0801e156146ef160fe9600f856d571ed3380d59"
+  },
+  "published_links": {
+    "telegram": "https://t.me/alphahubdesk/13",
+    "telegram_poll": "https://t.me/alphahubdesk/15",
+    "bluesky": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5iyer2ddt2g",
+    "devto_guide": "https://dev.to/alphahubdesk/what-does-tokenized-mean-in-crypto-a-plain-english-guide-2026-live-data-1ml0",
+    "lens": {
+      "signalmatrix": "https://hey.xyz/posts/1x56qbnmygnm2m9q8cr",
+      "whaleradar_hq": "https://hey.xyz/posts/1esx6qse51b7svrhvvb",
+      "ai_agents": "https://hey.xyz/posts/352y8ckbaw1qj3gmqae",
+      "nexusprime": "https://hey.xyz/posts/2m40ww5mp8vs7ggkcbn",
+      "alphaairdrops": "https://hey.xyz/posts/tefxcykh3c8b0gv4t2"
+    }
+  }
+}
