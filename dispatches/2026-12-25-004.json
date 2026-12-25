@@ -1,0 +1,156 @@
+{
+  "id": "004",
+  "shift": "morning",
+  "date": "2026-12-25",
+  "captured_at_utc": "2026-12-25T06:34:00Z",
+  "brand": "Alpha Hub",
+  "handle": "alphahubdesk",
+  "headline": "Ondo Reverses (-41.0% 7d), HL Outcomes (+45.0%) & Spot (+31.7%) Surge, HYPE Holds 4.65x OI/Vol",
+  "sources": [
+    "https://api.llama.fi/overview/fees",
+    "https://api.llama.fi/v2/chains",
+    "https://api.hyperliquid.xyz/info"
+  ],
+  "fees_usd": [
+    {
+      "protocol": "Hyperliquid Outcomes",
+      "slug": "hyperliquid-outcomes",
+      "category": "Prediction Market",
+      "total24h": 8403,
+      "total7d": 47754,
+      "total30d": 217166,
+      "change_1d_pct": 8.61,
+      "change_7d_pct": 44.98,
+      "change_7dover7d_pct": 14.83
+    },
+    {
+      "protocol": "Hyperliquid Spot Orderbook",
+      "slug": "hyperliquid-spot-orderbook",
+      "category": "Dexs",
+      "total24h": 93720,
+      "total7d": 421456,
+      "total30d": 2942750,
+      "change_1d_pct": 44.87,
+      "change_7d_pct": 31.69,
+      "change_7dover7d_pct": 6.77
+    },
+    {
+      "protocol": "Aster Perps",
+      "slug": "aster-perps",
+      "category": "Derivatives",
+      "total24h": 184104,
+      "total7d": 1169114,
+      "total30d": 5457372,
+      "change_1d_pct": -8.85,
+      "change_7d_pct": -1.59,
+      "change_7dover7d_pct": 11.98
+    },
+    {
+      "protocol": "edgeX V2",
+      "slug": "edgex-v2",
+      "category": "Derivatives",
+      "total24h": 67379,
+      "total7d": 497391,
+      "total30d": 2820379,
+      "change_1d_pct": 45.38,
+      "change_7d_pct": -6.91,
+      "change_7dover7d_pct": 45.45
+    },
+    {
+      "protocol": "Lighter Perps",
+      "slug": "lighter-perps",
+      "category": "Derivatives",
+      "total24h": 156014,
+      "total7d": 1197551,
+      "total30d": 5343603,
+      "change_1d_pct": 17.3,
+      "change_7d_pct": -10.24,
+      "change_7dover7d_pct": 58.63
+    },
+    {
+      "protocol": "Hyperliquid Perps",
+      "slug": "hyperliquid-perps",
+      "category": "Derivatives",
+      "total24h": 2995028,
+      "total7d": 20531061,
+      "total30d": 110507181,
+      "change_1d_pct": 0.72,
+      "change_7d_pct": -18.59,
+      "change_7dover7d_pct": 3.82
+    },
+    {
+      "protocol": "Ondo Global Markets",
+      "slug": "ondo-global-markets",
+      "category": "RWA",
+      "total24h": 5599,
+      "total7d": 35113,
+      "total30d": 75853,
+      "change_1d_pct": -7.93,
+      "change_7d_pct": -41.03,
+      "change_7dover7d_pct": 67.54
+    },
+    {
+      "protocol": "Lighter LLP",
+      "slug": "lighter-llp",
+      "category": "Derivatives",
+      "total24h": 23940,
+      "total7d": 411387,
+      "total30d": 1669446,
+      "change_1d_pct": 138.59,
+      "change_7d_pct": -55.68,
+      "change_7dover7d_pct": 127.24
+    }
+  ],
+  "chain_tvl_usd_billions": {
+    "Ethereum": 33.393,
+    "Base": 4.2,
+    "Solana": 4.135,
+    "BSC": 3.71,
+    "Hyperliquid L1": 2.345,
+    "Arbitrum": 1.1
+  },
+  "hyperliquid_perps": {
+    "BTC": {
+      "mark_usd": 49758.0,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 2394.5,
+      "vol_24h_usd_m": 2770.5,
+      "oi_to_vol": 0.86
+    },
+    "ETH": {
+      "mark_usd": 1574.11,
+      "funding_apr_pct": 4.62,
+      "oi_usd_m": 1053.5,
+      "vol_24h_usd_m": 663.6,
+      "oi_to_vol": 1.59
+    },
+    "SOL": {
+      "mark_usd": 61.81,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 297.4,
+      "vol_24h_usd_m": 163.9,
+      "oi_to_vol": 1.81
+    },
+    "HYPE": {
+      "mark_usd": 70.72,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 1341.0,
+      "vol_24h_usd_m": 288.5,
+      "oi_to_vol": 4.65
+    }
+  },
+  "assets": {
+    "card_image": "https://api.grove.storage/0f7d1b9256e5ce7fc8bf8b211a44f86ecadb5cae52eff33425fd6b7dd00ea953"
+  },
+  "published_links": {
+    "telegram": "https://t.me/alphahubdesk/11",
+    "bluesky": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5hy7nmlir2c",
+    "lens": {
+      "signalmatrix": "https://hey.xyz/posts/ne2v4qrsc74xf9104a",
+      "whaleradar_hq": "https://hey.xyz/posts/8jqxa36wgd1n8tsyrw",
+      "ai_agents": "https://hey.xyz/posts/ga0k4dg6p79170xy3n",
+      "nexusprime": "https://hey.xyz/posts/2b4v1wgftd2td0s72g2",
+      "alphaairdrops": "https://hey.xyz/posts/3h3c2dfcwj1z8e79rxr"
+    }
+  }
+}
