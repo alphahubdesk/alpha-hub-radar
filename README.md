@@ -36,6 +36,16 @@ Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, 
 
 ---
 
+---
+
+## Live Auto-Feed (GitHub Actions · 06:30 & 16:30 UTC)
+
+<!-- LIVE:START -->
+*Initializing automated feed…*
+<!-- LIVE:END -->
+
+---
+
 ## Quickstart — Read Live Snapshots (Python, Zero Dependencies)
 
 ```python
