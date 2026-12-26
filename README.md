@@ -54,3 +54,5 @@ Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, 
 - **Integrity:** Snapshots are stored verbatim as JSON in `/dispatches` with UTC timestamps — both spikes and pullbacks stay in the permanent record.
 
 *Data only. Not financial advice. Always verify figures directly on-chain.*
+
+| `006` | 2026-12-26 06:21 | Morning | SOL `-17.70%` APR shock, `HYPE 8.85x OI/Vol`, HL Spot `+98.9%`, Ondo `-70.9%` | [JSON](dispatches/2026-12-26-006.json) · [TG](https://t.me/alphahubdesk/16) · [BSKY](https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki74fpkq2o) |
