@@ -1,4 +1,4 @@
-![Alpha Hub Dispatch #005 Chart](https://api.grove.storage/a3af7ce812a381c7e5e8e376f07146a98f4205046fd2ef9f4938a83df138700d)
+![Alpha Hub Dispatch #006 Chart](https://api.grove.storage/8d89614d55d66aa86b19c9283f3c46fef4c62c9f939d303df0e78c5d0129e6e4)
 
 # Alpha Hub — On-Chain Market Intelligence Archive
 
@@ -13,7 +13,7 @@ Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, 
 
 ---
 
-## Latest Snapshot — Dispatch #005 (`2026-12-25 16:10 UTC`)
+## Latest Snapshot — Dispatch #006 (`2026-12-26 06:21 UTC`)
 
 **ETH funding flipped negative (`-1.13%` APR)** on Hyperliquid while `BTC`, `SOL`, and `HYPE` held `+10.95%`. **`HYPE` `OI/Vol` climbed to `5.63x`** (7.3× stickier than `BTC`'s `0.77x`), and **`Aster Perps` flipped green (`+6.8%` 7d)**.
 
