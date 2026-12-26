@@ -15,23 +15,22 @@ Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, 
 
 ## Latest Snapshot — Dispatch #006 (`2026-12-26 06:21 UTC`)
 
-**ETH funding flipped negative (`-1.13%` APR)** on Hyperliquid while `BTC`, `SOL`, and `HYPE` held `+10.95%`. **`HYPE` `OI/Vol` climbed to `5.63x`** (7.3× stickier than `BTC`'s `0.77x`), and **`Aster Perps` flipped green (`+6.8%` 7d)**.
+**SOL funding snapped to `-17.70%` APR** below `$60` while `ETH` bounced back to `+1.43%`. **`HYPE` `OI/Vol` hit `8.85x`** (11.8× stickier than `BTC`'s `0.75x`), **`HL Spot Book` doubled (`+98.9%` 7d)**, and **`Ondo Global Markets` plunged `-70.9%` 7d** (`$1,343` 24h — 72h reversal from `+152.7%`).
 
 | Protocol | Category | 7d Change | 30d Fees | 24h Fees |
 | :--- | :--- | ---: | ---: | ---: |
-| **Hyperliquid Outcomes** | Prediction Markets | **+45.0%** | $217,166 | $8,403 |
-| **Hyperliquid Spot Book** | Spot Orderbook | **+31.7%** | $2.94M | $93,720 |
-| **Aster Perps** | Perp DEX | **+6.8%** | $5.46M | $199,806 |
-| **edgeX V2** | Perp DEX | -6.9% | $2.82M | $67,379 |
-| **Lighter Perps** | ZK Perp DEX | -10.2% | $5.34M | $156,014 |
-| **Hyperliquid Perps** | Perp Leader | -18.6% | $110.51M | $3.00M |
-| **Ondo Global Markets** | Tokenized RWA | -41.0% | $75,853 | $5,599 |
-| **Lighter LLP** | LP Pool | -55.7% | $1.67M | $23,940 |
+| **Hyperliquid Spot Book** | Spot Orderbook | **+98.9%** | $2.92M | $91,894 |
+| **Hyperliquid Outcomes** | Prediction Markets | **+31.4%** | $217,009 | $9,156 |
+| **Aster Perps** | Perp DEX | -22.2% | $5.40M | $151,788 |
+| **Hyperliquid Perps** | Perp DEX | -22.3% | $108.94M | $2.56M |
+| **Lighter Perps** | ZK Perp DEX | -25.6% | $5.27M | $105,997 |
+| **edgeX V2** | Perp DEX | -28.9% | $2.80M | $54,126 |
+| **Lighter LLP** | Vault | -62.3% | $1.63M | $6,826 |
+| **Ondo Global Markets** | Tokenized RWA | **-70.9%** | $77,196 | $1,343 |
 
-**Chain TVL (`16:10 UTC`):** `Ethereum $33.51B` · **`Base $4.19B`** > `Solana $4.14B` (`+$45M`) · `BSC $3.72B` · `Hyperliquid L1 $2.33B`  
-**HL `OI/Vol` & Funding APR:** `HYPE 5.63x (+10.95%)` · `SOL 1.67x (+10.95%)` · **`ETH 1.45x (-1.13%)`** · `BTC 0.77x (+10.95%)`
+**Chain TVL:** Ethereum `$33.40B` · **Base `$4.151B` > Solana `$4.099B` (`+$52M` lead)** · BSC `$3.69B` · Hyperliquid L1 `$2.33B` · Arbitrum `$1.10B`
 
-**New Evergreen Guide:** [What Does Tokenized Mean in Crypto? (2026 Live Data)](https://dev.to/alphahubdesk/what-does-tokenized-mean-in-crypto-a-plain-english-guide-2026-live-data-1ml0)
+**Hyperliquid Perps (`OI/Vol` & Funding APR):** `HYPE` `8.85x` (`+10.95%`, `$69.05`) · `SOL` `1.99x` (**`-17.70%`**, `$59.88`) · `ETH` `1.58x` (`+1.43%`, `$1,559`) · `BTC` `0.75x` (`+7.07%`, `$48,951`)
 
 ---
 
