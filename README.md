@@ -42,7 +42,7 @@ Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, 
 
 
 ### Latest Brief — Dispatch #007 (2026-12-26)
-- **Evergreen Video (45s, 1080×1920):** [Watch on Telegram](https://t.me/alphahubdesk/18) — *Why Two Identical Markets Crash Differently (`OI ÷ 24h Vol`)*
+- **Evergreen Video (45s, 1080×1920):** [Watch on YouTube Shorts](https://youtube.com/shorts/mN_aMSz0yWo) · [Telegram](https://t.me/alphahubdesk/18) — *Why Two Identical Markets Crash Differently (`OI ÷ 24h Vol`)*
 - **Live Highlights:** `HYPE 11.49x` & `LINK 10.17x` vs `BTC 1.02x` · `AVAX -12.15%` funding APR vs majors `+10.95%` · 24h Fees `$55.14M (-14.7%)` · Ondo Yield Assets `+727.3% 1d` · Stablecoins `$278.91B`
 - **Archive:** [`dispatches/2026-12-26-007.json`](dispatches/2026-12-26-007.json)
 
