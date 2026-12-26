@@ -1,0 +1,177 @@
+{
+  "dispatch": "007",
+  "date_utc": "2026-12-26T13:56:15.497203Z",
+  "theme": "Sticky Leverage vs Fast Flow (OI/Volume Ratio & Funding Divergence)",
+  "video_mp4_url": "https://api.grove.storage/ef2f3ec4689961b83bf16f07a02ecefdb0055b08e7f86cfb1e6b5f987f0493b8",
+  "telegram_video": "https://t.me/alphahubdesk/18",
+  "telegram_chart": "https://t.me/alphahubdesk/19",
+  "bluesky": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5lb7poixe2o",
+  "youtube_playlists": [
+    "PLadGIrXIz8Lo",
+    "PLDZiF0C7J4x4",
+    "PLJzqKEq7O1ug",
+    "PLSB9m_gK2ul4",
+    "PLLs4HYPoHEZM"
+  ],
+  "data": {
+    "utc": "2026-12-26T13:46:24.632929Z",
+    "hl": [
+      {
+        "asset": "BTC",
+        "mark": 49318.0,
+        "chg24h": -0.59,
+        "funding_apr": 10.95,
+        "oi_m": 2468.09,
+        "vol_m": 2428.03,
+        "oi_vol": 1.02
+      },
+      {
+        "asset": "ETH",
+        "mark": 1575.65,
+        "chg24h": -0.5,
+        "funding_apr": 6.73,
+        "oi_m": 1034.17,
+        "vol_m": 449.78,
+        "oi_vol": 2.3
+      },
+      {
+        "asset": "SOL",
+        "mark": 60.2,
+        "chg24h": -1.99,
+        "funding_apr": 10.95,
+        "oi_m": 295.36,
+        "vol_m": 132.12,
+        "oi_vol": 2.24
+      },
+      {
+        "asset": "AVAX",
+        "mark": 5.7155,
+        "chg24h": -3.99,
+        "funding_apr": -12.15,
+        "oi_m": 9.44,
+        "vol_m": 1.42,
+        "oi_vol": 6.62
+      },
+      {
+        "asset": "ARB",
+        "mark": 0.1065,
+        "chg24h": -1.53,
+        "funding_apr": 10.95,
+        "oi_m": 4.33,
+        "vol_m": 1.35,
+        "oi_vol": 3.2
+      },
+      {
+        "asset": "DOGE",
+        "mark": 0.0492,
+        "chg24h": -2.15,
+        "funding_apr": 7.84,
+        "oi_m": 16.3,
+        "vol_m": 5.79,
+        "oi_vol": 2.81
+      },
+      {
+        "asset": "SUI",
+        "mark": 0.5707,
+        "chg24h": -3.3,
+        "funding_apr": 6.48,
+        "oi_m": 12.77,
+        "vol_m": 2.27,
+        "oi_vol": 5.63
+      },
+      {
+        "asset": "LINK",
+        "mark": 7.8235,
+        "chg24h": -0.89,
+        "funding_apr": 10.95,
+        "oi_m": 26.66,
+        "vol_m": 2.62,
+        "oi_vol": 10.17
+      },
+      {
+        "asset": "XRP",
+        "mark": 0.8055,
+        "chg24h": -1.18,
+        "funding_apr": 5.18,
+        "oi_m": 70.73,
+        "vol_m": 29.96,
+        "oi_vol": 2.36
+      },
+      {
+        "asset": "AAVE",
+        "mark": 93.87,
+        "chg24h": -2.93,
+        "funding_apr": 10.95,
+        "oi_m": 40.85,
+        "vol_m": 6.27,
+        "oi_vol": 6.52
+      },
+      {
+        "asset": "HYPE",
+        "mark": 69.606,
+        "chg24h": 0.53,
+        "funding_apr": 10.95,
+        "oi_m": 1318.66,
+        "vol_m": 114.8,
+        "oi_vol": 11.49
+      }
+    ],
+    "dl_perps_24h": null,
+    "dl_perps_1d": null,
+    "dl_perps_top": [],
+    "dl_fees_top": [
+      {
+        "name": "Tether",
+        "total24h": 16896125,
+        "change_1d": -0.01
+      },
+      {
+        "name": "Circle USDC",
+        "total24h": 6968129,
+        "change_1d": 0.79
+      },
+      {
+        "name": "Polymarket US",
+        "total24h": 3472375,
+        "change_1d": 8.08
+      },
+      {
+        "name": "Fragment",
+        "total24h": 2653161,
+        "change_1d": 11.44
+      },
+      {
+        "name": "Hyperliquid Perps",
+        "total24h": 2556136,
+        "change_1d": -14.65
+      },
+      {
+        "name": "PumpSwap",
+        "total24h": 1154496,
+        "change_1d": -6.17
+      },
+      {
+        "name": "Lido Liquid Staking",
+        "total24h": 1022945,
+        "change_1d": 0.03
+      },
+      {
+        "name": "pump.fun",
+        "total24h": 908715,
+        "change_1d": -9.06
+      },
+      {
+        "name": "Sky Lending",
+        "total24h": 903844,
+        "change_1d": -1.18
+      },
+      {
+        "name": "Uniswap V4",
+        "total24h": 901541,
+        "change_1d": -7.58
+      }
+    ],
+    "stablecoins_b": 278.91,
+    "stablecoins_7d_pct": 0.05
+  }
+}
