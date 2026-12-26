@@ -1,0 +1,152 @@
+{
+  "dispatch": "006",
+  "shift": "morning",
+  "brand": "Alpha Hub",
+  "handle": "alphahubdesk",
+  "timestamp_utc": "2026-12-26T06:21:00Z",
+  "headline": "SOL funding snaps to -17.70% APR below $60; HYPE locks at 8.85x OI/Vol; HL Spot +98.9% 7d; Ondo Global -70.9% 7d (72h reversal)",
+  "defillama_fees": {
+    "hyperliquid_spot_orderbook": {
+      "fees_24h": 91894,
+      "fees_7d": 467153,
+      "fees_30d": 2923385,
+      "change_1d_pct": -1.95,
+      "change_7d_pct": 98.92,
+      "change_7d_over_7d_pct": 21.93
+    },
+    "hyperliquid_outcomes": {
+      "fees_24h": 9156,
+      "fees_7d": 49943,
+      "fees_30d": 217009,
+      "change_1d_pct": 8.96,
+      "change_7d_pct": 31.42,
+      "change_7d_over_7d_pct": 18.68
+    },
+    "aster_perps": {
+      "fees_24h": 151788,
+      "fees_7d": 1125781,
+      "fees_30d": 5399155,
+      "change_1d_pct": -14.9,
+      "change_7d_pct": -22.24,
+      "change_7d_over_7d_pct": 4.31
+    },
+    "hyperliquid_perps": {
+      "fees_24h": 2556136,
+      "fees_7d": 19798761,
+      "fees_30d": 108937774,
+      "change_1d_pct": -14.65,
+      "change_7d_pct": -22.27,
+      "change_7d_over_7d_pct": -2.56
+    },
+    "lighter_perps": {
+      "fees_24h": 105997,
+      "fees_7d": 1161170,
+      "fees_30d": 5273829,
+      "change_1d_pct": -32.06,
+      "change_7d_pct": -25.55,
+      "change_7d_over_7d_pct": 43.22
+    },
+    "edgex_v2": {
+      "fees_24h": 54126,
+      "fees_7d": 475348,
+      "fees_30d": 2797689,
+      "change_1d_pct": -19.67,
+      "change_7d_pct": -28.94,
+      "change_7d_over_7d_pct": 25.15
+    },
+    "lighter_llp": {
+      "fees_24h": 6826,
+      "fees_7d": 400116,
+      "fees_30d": 1634328,
+      "change_1d_pct": -71.49,
+      "change_7d_pct": -62.28,
+      "change_7d_over_7d_pct": 110.3
+    },
+    "ondo_global_markets": {
+      "fees_24h": 1343,
+      "fees_7d": 31847,
+      "fees_30d": 77196,
+      "change_1d_pct": -76.01,
+      "change_7d_pct": -70.86,
+      "change_7d_over_7d_pct": 36.66
+    }
+  },
+  "chain_tvl_usd_b": {
+    "ethereum": 33.404,
+    "base": 4.151,
+    "solana": 4.099,
+    "bsc": 3.687,
+    "hyperliquid_l1": 2.332,
+    "arbitrum": 1.104,
+    "base_minus_solana_usd_m": 52
+  },
+  "hyperliquid_perps": {
+    "BTC": {
+      "mark": 48951.0,
+      "funding_apr_pct": 7.07,
+      "oi_usd_m": 2373.2,
+      "vol_24h_usd_m": 3145.4,
+      "oi_to_vol": 0.75
+    },
+    "ETH": {
+      "mark": 1559.1,
+      "funding_apr_pct": 1.43,
+      "oi_usd_m": 1014.4,
+      "vol_24h_usd_m": 642.8,
+      "oi_to_vol": 1.58
+    },
+    "SOL": {
+      "mark": 59.88,
+      "funding_apr_pct": -17.7,
+      "oi_usd_m": 289.7,
+      "vol_24h_usd_m": 145.9,
+      "oi_to_vol": 1.99
+    },
+    "HYPE": {
+      "mark": 69.05,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 1307.0,
+      "vol_24h_usd_m": 147.6,
+      "oi_to_vol": 8.85
+    }
+  },
+  "assets": {
+    "master": "https://api.grove.storage/8d89614d55d66aa86b19c9283f3c46fef4c62c9f939d303df0e78c5d0129e6e4",
+    "signalmatrix": "https://api.grove.storage/034888f35e03148622284f32ff31f2f3196e77fb343bea4c0706e18694ff6f93",
+    "whaleradar_hq": "https://api.grove.storage/41ab5eb2fe86b5a47b824f32fcb07d887747600874cd9dd50bd7b2da6331509c",
+    "ai_agents": "https://api.grove.storage/4023886628d1a501ccfc9a120c5e5fcfa3bf2266d83a5f6fe7e4794debea0fa5",
+    "nexusprime": "https://api.grove.storage/b240d43b3528892bd18bc995154b30ce01d3dc3b9bfd0a07f99eeedd76dead78",
+    "alphaairdrops": "https://api.grove.storage/5d76b2f77dcd39c9e2cbbc7518b0edcaf2586aceddedaaafe94fe64b8e558cab"
+  },
+  "published": {
+    "telegram": "https://t.me/alphahubdesk/16",
+    "bluesky_thread": [
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki74fpkq2o",
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki76wx3u2c",
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki7b4yix2f"
+    ],
+    "bluesky_replies": [
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki4tfqlt2c",
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki4wy3sx2d",
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki52kvof2o",
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki567mp32l",
+      "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki5brczq2g"
+    ],
+    "lens_posts": {
+      "signalmatrix": "https://hey.xyz/posts/qdcykfe543q16gk0g3",
+      "whaleradar_hq": "https://hey.xyz/posts/2qyk3qr0regtxqtvvba",
+      "ai_agents": "https://hey.xyz/posts/2r4jdtwywkf509r1gy3",
+      "nexusprime": "https://hey.xyz/posts/8fmfb3gczaaxzcer0d",
+      "alphaairdrops": "https://hey.xyz/posts/29hkjarbspwph5h3vpq"
+    },
+    "lens_comments": [
+      "https://hey.xyz/posts/2keg1xg6s5y2xpebmwy",
+      "https://hey.xyz/posts/2bvwjhf28q8yb3n6w3q"
+    ]
+  },
+  "sources": [
+    "https://api.llama.fi",
+    "https://api.hyperliquid.xyz/info"
+  ],
+  "disclaimer": "Data only, not financial advice."
+}
