@@ -1,50 +1,32 @@
-![Alpha Hub Dispatch #006 Chart](https://api.grove.storage/8d89614d55d66aa86b19c9283f3c46fef4c62c9f939d303df0e78c5d0129e6e4)
+![Alpha Hub Dispatch #007 Chart](https://api.grove.storage/81b910fbb2f4b63dd922a18ad8938688d50253bb72fbd6cbf466841516829683)
 
-# Alpha Hub — On-Chain Market Intelligence Archive
+# Alpha Hub — Open Market Data & Intelligence Archive
 
-Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, and **prediction venues**. Live data, plain language, no paid promos.
+Field notes on emerging markets — **Perp DEXs**, **tokenized RWAs**, **macro liquidity**, and **prediction venues**. Live public data, plain language, zero paid promos.
 
 | Channel | Handle / Link | Format |
 | :--- | :--- | :--- |
-| **Telegram** | [@alphahubdesk](https://t.me/alphahubdesk) | Daily morning & evening chart briefs |
+| **YouTube** | [@alphahubdesk](https://youtube.com/@alphahubdesk) | Evergreen visual Shorts & deep explainers |
+| **Telegram** | [@alphahubdesk](https://t.me/alphahubdesk) | Daily morning & evening briefs with charts |
 | **Bluesky** | [@alphahubdesk.bsky.social](https://bsky.app/profile/alphahubdesk.bsky.social) | Live threads & data commentary |
-| **Dev.to** | [@alphahubdesk](https://dev.to/alphahubdesk) | Plain-English SEO guides & analyses |
+| **Dev.to** | [@alphahubdesk](https://dev.to/alphahubdesk) | Code-first Python tutorials + video walkthroughs |
 | **Lens v3** | `@signalmatrix` · `@whaleradar_hq` · `@ai_agents` · `@nexusprime` · `@alphaairdrops` | 5 distinct niche beats on `hey.xyz` |
+| **Hub** | [alphahubdesk.github.io](https://alphahubdesk.github.io) | Official portal & directory |
 
 ---
 
-## Latest Snapshot — Dispatch #006 (`2026-12-26 06:21 UTC`)
+## Latest Brief — Dispatch #007 (`2026-12-26`)
 
-**SOL funding snapped to `-17.70%` APR** below `$60` while `ETH` bounced back to `+1.43%`. **`HYPE` `OI/Vol` hit `8.85x`** (11.8× stickier than `BTC`'s `0.75x`), **`HL Spot Book` doubled (`+98.9%` 7d)**, and **`Ondo Global Markets` plunged `-70.9%` 7d** (`$1,343` 24h — 72h reversal from `+152.7%`).
+**Sticky Leverage vs Fast Flow** — Why two perpetual markets with identical Open Interest behave completely differently during a selloff.
 
-| Protocol | Category | 7d Change | 30d Fees | 24h Fees |
-| :--- | :--- | ---: | ---: | ---: |
-| **Hyperliquid Spot Book** | Spot Orderbook | **+98.9%** | $2.92M | $91,894 |
-| **Hyperliquid Outcomes** | Prediction Markets | **+31.4%** | $217,009 | $9,156 |
-| **Aster Perps** | Perp DEX | -22.2% | $5.40M | $151,788 |
-| **Hyperliquid Perps** | Perp DEX | -22.3% | $108.94M | $2.56M |
-| **Lighter Perps** | ZK Perp DEX | -25.6% | $5.27M | $105,997 |
-| **edgeX V2** | Perp DEX | -28.9% | $2.80M | $54,126 |
-| **Lighter LLP** | Vault | -62.3% | $1.63M | $6,826 |
-| **Ondo Global Markets** | Tokenized RWA | **-70.9%** | $77,196 | $1,343 |
-
-**Chain TVL:** Ethereum `$33.40B` · **Base `$4.151B` > Solana `$4.099B` (`+$52M` lead)** · BSC `$3.69B` · Hyperliquid L1 `$2.33B` · Arbitrum `$1.10B`
-
-**Hyperliquid Perps (`OI/Vol` & Funding APR):** `HYPE` `8.85x` (`+10.95%`, `$69.05`) · `SOL` `1.99x` (**`-17.70%`**, `$59.88`) · `ETH` `1.58x` (`+1.43%`, `$1,559`) · `BTC` `0.75x` (`+7.07%`, `$48,951`)
-
----
-
----
-
----
-
-## Live Auto-Feed (GitHub Actions · 06:30 & 16:30 UTC)
-
-
-### Latest Brief — Dispatch #007 (2026-12-26)
-- **Evergreen Video (45s, 1080×1920):** [Watch on YouTube Shorts](https://youtube.com/shorts/44NgbucmSBY) · [Telegram](https://t.me/alphahubdesk/18) — *Why Two Identical Markets Crash Differently (`OI ÷ 24h Vol`)*
-- **Live Highlights:** `HYPE 11.49x` & `LINK 10.17x` vs `BTC 1.02x` · `AVAX -12.15%` funding APR vs majors `+10.95%` · 24h Fees `$55.14M (-14.7%)` · Ondo Yield Assets `+727.3% 1d` · Stablecoins `$278.91B`
+- **45s Video Explainer:** [Watch on YouTube Shorts](https://youtube.com/shorts/44NgbucmSBY) · [Telegram](https://t.me/alphahubdesk/18)
+- **OI / 24h Volume (Hyperliquid):** `HYPE 11.49x` · `LINK 10.17x` · `AVAX 6.62x` · `AAVE 6.52x` · `ETH 2.30x` · `BTC 1.02x`
+- **Funding Divergence (APR):** `AVAX` flipped **`-12.15%`** while majors held near **`+10.95%`**
+- **24h Protocol Fees:** `$55.14M (-14.7%)` — Tether `$16.90M`, Circle `$6.97M`, Polymarket US `$3.47M (+8.1%)`, Fragment `$2.65M (+11.4%)`, Ondo Yield Assets `$245.8K (+727.3% 1d)`
+- **Stablecoins:** `$278.91B (+0.05% 7d)`
 - **Archive:** [`dispatches/2026-12-26-007.json`](dispatches/2026-12-26-007.json)
+
+---
 
 <!-- LIVE:START -->
 **Auto-updated:** `2026-12-26 07:41 UTC` via GitHub Actions · [Raw JSON](snapshots/latest.json) · [RSS Feed](feed.xml)
@@ -115,3 +97,4 @@ Official hub: https://alphahubdesk.github.io
 *Data only. Not financial advice. Always verify figures directly on-chain.*
 
 | `006` | 2026-12-26 06:21 | Morning | SOL `-17.70%` APR shock, `HYPE 8.85x OI/Vol`, HL Spot `+98.9%`, Ondo `-70.9%` | [JSON](dispatches/2026-12-26-006.json) · [TG](https://t.me/alphahubdesk/16) · [BSKY](https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki74fpkq2o) |
+
