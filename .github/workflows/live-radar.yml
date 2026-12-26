@@ -1,0 +1,32 @@
+name: Live On-Chain Radar
+
+on:
+  schedule:
+    - cron: "30 6,16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch live DeFiLlama & Hyperliquid snapshot
+        run: python scripts/fetch_snapshot.py
+
+      - name: Commit updated snapshot, README & RSS feed
+        run: |
+          git config user.name "alphahubdesk-bot"
+          git config user.email "bot@alphahubdesk.github.io"
+          git add snapshots/ README.md feed.xml
+          git diff --cached --quiet || git commit -m "chore(radar): automated UTC snapshot"
+          git push
