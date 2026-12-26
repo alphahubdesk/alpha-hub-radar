@@ -1,0 +1,101 @@
+{
+  "source": "Alpha Hub Automated Radar",
+  "timestamp_utc": "2026-12-26T20:15:22Z",
+  "defillama_fees": {
+    "hyperliquid_spot_orderbook": {
+      "name": "Hyperliquid Spot Orderbook",
+      "fees_24h": 91894.0,
+      "fees_7d": 467153.0,
+      "fees_30d": 2923385.0,
+      "change_1d_pct": -1.95,
+      "change_7d_pct": 98.92
+    },
+    "hyperliquid_outcomes": {
+      "name": "Hyperliquid Outcomes",
+      "fees_24h": 9156.0,
+      "fees_7d": 49943.0,
+      "fees_30d": 217009.0,
+      "change_1d_pct": 8.96,
+      "change_7d_pct": 31.42
+    },
+    "hyperliquid_perps": {
+      "name": "Hyperliquid Perps",
+      "fees_24h": 2556136.0,
+      "fees_7d": 19798761.0,
+      "fees_30d": 108937774.0,
+      "change_1d_pct": -14.65,
+      "change_7d_pct": -22.27
+    },
+    "aster_perps": {
+      "name": "Aster Perps",
+      "fees_24h": 100801.0,
+      "fees_7d": 1125781.0,
+      "fees_30d": 5399155.0,
+      "change_1d_pct": -43.48,
+      "change_7d_pct": -48.36
+    },
+    "lighter_perps": {
+      "name": "Lighter Perps",
+      "fees_24h": 105997.0,
+      "fees_7d": 1161170.0,
+      "fees_30d": 5273829.0,
+      "change_1d_pct": -32.06,
+      "change_7d_pct": -25.55
+    },
+    "edgex_v2": {
+      "name": "edgeX V2",
+      "fees_24h": 54126.0,
+      "fees_7d": 475348.0,
+      "fees_30d": 2797689.0,
+      "change_1d_pct": -19.67,
+      "change_7d_pct": -28.94
+    },
+    "ondo_global_markets": {
+      "name": "Ondo Global Markets",
+      "fees_24h": 1343.0,
+      "fees_7d": 31847.0,
+      "fees_30d": 77196.0,
+      "change_1d_pct": -76.01,
+      "change_7d_pct": -70.86
+    }
+  },
+  "chain_tvl_usd_b": {
+    "Arbitrum": 1.105,
+    "BSC": 3.605,
+    "Base": 4.183,
+    "Hyperliquid L1": 2.353,
+    "Ethereum": 33.727,
+    "Solana": 4.098
+  },
+  "hyperliquid_perps": {
+    "BTC": {
+      "mark": 49361.0,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 2504.24,
+      "vol_24h_usd_m": 2183.12,
+      "oi_to_vol": 1.15
+    },
+    "ETH": {
+      "mark": 1575.48,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 1042.39,
+      "vol_24h_usd_m": 318.31,
+      "oi_to_vol": 3.27
+    },
+    "SOL": {
+      "mark": 60.142,
+      "funding_apr_pct": 5.82,
+      "oi_usd_m": 294.96,
+      "vol_24h_usd_m": 122.32,
+      "oi_to_vol": 2.41
+    },
+    "HYPE": {
+      "mark": 69.687,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 1321.77,
+      "vol_24h_usd_m": 99.16,
+      "oi_to_vol": 13.33
+    }
+  },
+  "disclaimer": "Data only, not financial advice."
+}
