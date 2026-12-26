@@ -34,6 +34,31 @@ Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, 
 
 ---
 
+---
+
+## Quickstart — Read Live Snapshots (Python, Zero Dependencies)
+
+```python
+import json, urllib.request
+
+url = "https://raw.githubusercontent.com/alphahubdesk/alpha-hub-radar/main/dispatches/2026-12-26-006.json"
+data = json.loads(urllib.request.urlopen(url).read().decode())
+
+print(data["headline"])
+for sym, m in data["hyperliquid_perps"].items():
+    print(f"{sym:4s} | mark=${m['mark']:,.2f} | APR={m['funding_apr_pct']:+.2f}% | OI/Vol={m['oi_to_vol']:.2f}x")
+```
+
+Or via `curl`:
+```bash
+curl -sL https://raw.githubusercontent.com/alphahubdesk/alpha-hub-radar/main/dispatches/2026-12-26-006.json | jq '.hyperliquid_perps'
+```
+
+If you pull these daily JSON snapshots into a bot, dashboard, or research notebook, **a ⭐ star helps others discover the archive!**
+Official hub: https://alphahubdesk.github.io
+
+---
+
 ## Dispatch Archive
 
 | # | Date (UTC) | Topic | Data | Read |
