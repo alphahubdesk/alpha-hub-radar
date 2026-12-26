@@ -133,11 +133,11 @@
       "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5ki5brczq2g"
     ],
     "lens_posts": {
-      "signalmatrix": "https://hey.xyz/posts/qdcykfe543q16gk0g3",
-      "whaleradar_hq": "https://hey.xyz/posts/2qyk3qr0regtxqtvvba",
-      "ai_agents": "https://hey.xyz/posts/2r4jdtwywkf509r1gy3",
-      "nexusprime": "https://hey.xyz/posts/8fmfb3gczaaxzcer0d",
-      "alphaairdrops": "https://hey.xyz/posts/29hkjarbspwph5h3vpq"
+      "signalmatrix": "https://hey.xyz/posts/22tvqdk6zgk29bav5nh",
+      "whaleradar_hq": "https://hey.xyz/posts/3bt14gds2v87fex2azc",
+      "ai_agents": "https://hey.xyz/posts/2j6av0ambrm0dsbnn10",
+      "nexusprime": "https://hey.xyz/posts/1mrp0b1kdncbsfmh97d",
+      "alphaairdrops": "https://hey.xyz/posts/18v5srsnwq5vakkqzrv"
     },
     "lens_comments": [
       "https://hey.xyz/posts/2keg1xg6s5y2xpebmwy",
@@ -148,5 +148,6 @@
     "https://api.llama.fi",
     "https://api.hyperliquid.xyz/info"
   ],
-  "disclaimer": "Data only, not financial advice."
+  "disclaimer": "Data only, not financial advice.",
+  "lens_metadata_schema": "https://json-schemas.lens.dev/posts/image/3.0.0.json"
 }
