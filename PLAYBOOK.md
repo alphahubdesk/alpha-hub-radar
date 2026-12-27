@@ -1,11 +1,11 @@
-# Alpha Hub — Final Master Operating Playbook (`v2.1` · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v2.2` · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
 > Never skip the Pre-Flight Gates. Never change cadence or drift back to spam without updating this file.
 > If any request harms reach, triggers spam filters, or violates quality, **push back honestly with data.**
 
-**Version:** `v2.1 (FINAL)` · **Locked:** `2026-12-27 UTC`  
+**Version:** `v2.2 (FINAL)` · **Locked:** `2026-12-27 UTC`  
 **Brand:** `Alpha Hub` · **Handle:** `alphahubdesk` · **Hub:** `https://alphahubdesk.github.io`  
 **Budget:** `$0` · **Timezone Anchor:** Afghanistan Time (`AFT = UTC+4:30`; US Winter `PST = UTC-8 / EST = UTC-5`). *Shift all AFT slots ~1 hour earlier during US Daylight Saving Time (Mar–Nov).*
 
@@ -135,5 +135,34 @@
 ### D. Safe Organic Follow Policy (Quality Over Churn)
 - **Max genuine follows:** **2–3 relevant accounts/platform/day** (only creators whose content you genuinely read or reply to).
 - **Zero forced unfollow loops.** Clean up only truly inactive/spam accounts manually every few months (never in bulk batches).
+
+---
+
+## 8. Rare, Institutional-Grade Content Formula & Strict Live-Slot Gate (`v2.2`)
+
+### A. Strict Live-Clock Execution Gate (`NO SLOT = NO POST`)
+1. Fetch **real live UTC time** (e.g., from HTTP `Date` header or system UTC clock) and convert to **Afghanistan Time (`AFT = UTC+4:30`)**.
+2. Read **`PLAYBOOK.md`** AND **`state/last_runs.json`** (plus cross-check the target account's latest live post timestamp to guarantee **zero duplicates**).
+3. **Slot Matching Window:** A scheduled slot is **DUE** only if:
+   - Current AFT time is within **`-15 min` to `+45 min`** of that slot's scheduled time (e.g., `17:30` YouTube slot matches `17:15–18:15 AFT`), **AND**
+   - That slot has **NOT** already executed on the same calendar date in `state/last_runs.json` (or live API).
+   - **Dev.to** is ONLY due on **Tuesday, Wednesday, or Thursday** (`17:45–18:45 AFT`).
+   - **Lens** enforces a hard **`>= 180 min` (3-hour)** gap from the most recent post on *any* other Alpha Hub Lens account.
+   - **YouTube** is NEVER attempted before **`12:30 PM AFT` (`08:00 UTC`)**.
+4. **If NO slot is currently due:**
+   - **STOP IMMEDIATELY — publish ZERO posts.**
+   - Check incoming unanswered comments/mentions across active accounts (draft suggested replies ONLY — never auto-send without approval unless explicitly instructed).
+   - Tell the user plainly: *"It is not currently time to post"* + exact **next upcoming slot & remaining minutes in AFT**.
+
+### B. The "1-in-10,000" Rare Editorial Standard (Never Generic, Never Bot-Like)
+Every single post, video, chart, or tutorial must combine ALL 4 layers — if it lacks any layer, **rewrite before publishing**:
+1. **The Contrarian Hook:** Open with one surprising truth that overturns what 99% of people assume (backed instantly by real numbers — zero hype, zero clickbait lies).
+2. **Cross-Dataset Synthesis (What makes Alpha Hub rare!):** Never echo a single price chart or headline. Combine **at least 2 independent public data sources** nobody else puts side-by-side (e.g., *NY Fed SOFR × DeFiLlama stablecoin fees*, *Hyperliquid OI/Vol × Bitcoin mempool fees*, *Polymarket volume × perp DEX revenue*).
+3. **Editorial Visual Craft:** Bespoke **obsidian (`#05070B`) / warm gold (`#F5C542`) / ivory (`#F8F6F0`)** typography-led data graphic — visually inspected before upload (`0` text collisions, `0` clipping, `405×720` center safe zone on YouTube Shorts, `@alphahubdesk` subtle watermark).
+4. **Plain-English Clarity + Reproducibility:** A curious 16-year-old understands the takeaway in 10 seconds, while a senior quant can verify every number directly from the public API link or Python snippet. Zero filler, zero AI clichés (*"In today's fast-paced world…"* / *"Let's dive in!"* strictly banned).
+
+### C. State Logging After Every Completed Slot
+- Update **`state/last_runs.json`** on GitHub with the exact UTC timestamp, date (`AFT`), slot key, and live published URL.
+- Clean up ALL `/tmp` and `./.tmp_*` temporary files so the workspace remains 100% spotless.
 
 *Sources verified `2026-12-27`: YouTube Shorts retention/loop/no-quota-penalty/Finance RPM & optimal EST/UTC windows; DEV.to spam-velocity/tag/SEO/reading-hour benchmarks; Bluesky AT Protocol public blocks/labelers/3:1 replies/Custom Feeds/Starter Packs & peak times; Lens Chain vs Bluesky/Farcaster active wallet scale & on-chain Sybil detection; Telegram push-fatigue/silent-message/forward-chain & optimal check-in windows.*
