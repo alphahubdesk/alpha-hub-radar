@@ -1,0 +1,224 @@
+{
+  "dispatch": "008",
+  "date_utc": "2026-12-27T06:59:27.621309Z",
+  "headline": "Tether + Circle capture 43.8% of all crypto fees ($23.85M/d, $713.6M/30d) \u2014 6.6x Hyperliquid",
+  "sources": {
+    "ny_fed_sofr": {
+      "effectiveDate": "2026-12-23",
+      "type": "SOFR",
+      "percentRate": 4.19,
+      "percentPercentile1": 4.12,
+      "percentPercentile25": 4.17,
+      "percentPercentile75": 4.25,
+      "percentPercentile99": 4.27,
+      "volumeInBillions": 3241,
+      "revisionIndicator": ""
+    },
+    "defillama_fees_24h_usd": 54409636.34,
+    "defillama_fees_change_1d_pct": -1.55,
+    "top_fees": [
+      {
+        "name": "Tether",
+        "total24h": 16882183,
+        "change_1d": -0.08,
+        "total30d": 507490568
+      },
+      {
+        "name": "Circle USDC",
+        "total24h": 6972980,
+        "change_1d": 0.07,
+        "total30d": 206056434
+      },
+      {
+        "name": "Polymarket US",
+        "total24h": 3862597,
+        "change_1d": 11.24,
+        "total30d": 113229589
+      },
+      {
+        "name": "Fragment",
+        "total24h": 2653161,
+        "change_1d": 0,
+        "total30d": 36896712
+      },
+      {
+        "name": "Hyperliquid Perps",
+        "total24h": 1634081,
+        "change_1d": -36.07,
+        "total30d": 108365072
+      },
+      {
+        "name": "PumpSwap",
+        "total24h": 1252450,
+        "change_1d": 8.48,
+        "total30d": 37897505
+      },
+      {
+        "name": "Polymarket International",
+        "total24h": 1047551,
+        "change_1d": 82.2,
+        "total30d": 28568028
+      },
+      {
+        "name": "Lido Liquid Staking",
+        "total24h": 1013908,
+        "change_1d": -1.46,
+        "total30d": 36727165
+      },
+      {
+        "name": "pump.fun",
+        "total24h": 1007271,
+        "change_1d": 10.85,
+        "total30d": 31154016
+      },
+      {
+        "name": "Sky Lending",
+        "total24h": 915485,
+        "change_1d": 1.29,
+        "total30d": 27054988
+      }
+    ],
+    "ondo": [
+      {
+        "name": "Ondo Yield Assets",
+        "total24h": 245839,
+        "change_1d": 0.02
+      },
+      {
+        "name": "Ondo Global Markets",
+        "total24h": 452,
+        "change_1d": -66.34
+      }
+    ],
+    "stablecoins_total_b": 279.07,
+    "stablecoins_7d_pct": 0.02,
+    "top_stables_b": {
+      "USDT": 169.33,
+      "USDC": 69.23,
+      "USDe": 5.05,
+      "USDS": 4.75,
+      "DAI": 3.65
+    },
+    "bitcoin_mempool": {
+      "height": 981802,
+      "fees_sat_vb": {
+        "fastestFee": 1,
+        "halfHourFee": 1,
+        "hourFee": 1,
+        "economyFee": 1,
+        "minimumFee": 1
+      },
+      "difficulty_change_pct": -4.47,
+      "remaining_blocks": 2006
+    }
+  },
+  "hyperliquid_perps": {
+    "BTC": {
+      "mark": 49313.5,
+      "chg24h_pct": 0.75,
+      "funding_apr_pct": 10.95,
+      "oi_m": 2511.8,
+      "vol_m": 1377.44,
+      "oi_to_vol": 1.82
+    },
+    "HYPE": {
+      "mark": 68.8991,
+      "chg24h_pct": -0.29,
+      "funding_apr_pct": 10.95,
+      "oi_m": 1309.83,
+      "vol_m": 78.29,
+      "oi_to_vol": 16.73
+    },
+    "ETH": {
+      "mark": 1581.4,
+      "chg24h_pct": 1.48,
+      "funding_apr_pct": 2.05,
+      "oi_m": 1035.38,
+      "vol_m": 229.49,
+      "oi_to_vol": 4.51
+    },
+    "SOL": {
+      "mark": 60.05,
+      "chg24h_pct": 0.42,
+      "funding_apr_pct": 10.95,
+      "oi_m": 290.42,
+      "vol_m": 108.48,
+      "oi_to_vol": 2.68
+    },
+    "XRP": {
+      "mark": 0.8026,
+      "chg24h_pct": 0.06,
+      "funding_apr_pct": -6.81,
+      "oi_m": 70.74,
+      "vol_m": 14.16,
+      "oi_to_vol": 4.99
+    },
+    "AAVE": {
+      "mark": 95.225,
+      "chg24h_pct": 1.97,
+      "funding_apr_pct": -4.89,
+      "oi_m": 41.99,
+      "vol_m": 2.73,
+      "oi_to_vol": 15.39
+    },
+    "LINK": {
+      "mark": 7.7981,
+      "chg24h_pct": -0.13,
+      "funding_apr_pct": 10.95,
+      "oi_m": 26.67,
+      "vol_m": 1.09,
+      "oi_to_vol": 24.49
+    },
+    "DOGE": {
+      "mark": 0.0486,
+      "chg24h_pct": -1.17,
+      "funding_apr_pct": -4.84,
+      "oi_m": 16.21,
+      "vol_m": 2.46,
+      "oi_to_vol": 6.58
+    },
+    "SUI": {
+      "mark": 0.5697,
+      "chg24h_pct": -1.17,
+      "funding_apr_pct": -20.15,
+      "oi_m": 13.04,
+      "vol_m": 1.57,
+      "oi_to_vol": 8.31
+    },
+    "AVAX": {
+      "mark": 5.7465,
+      "chg24h_pct": -0.39,
+      "funding_apr_pct": -5.73,
+      "oi_m": 9.74,
+      "vol_m": 1.28,
+      "oi_to_vol": 7.62
+    },
+    "ARB": {
+      "mark": 0.1044,
+      "chg24h_pct": -2.04,
+      "funding_apr_pct": 10.95,
+      "oi_m": 4.25,
+      "vol_m": 0.77,
+      "oi_to_vol": 5.5
+    }
+  },
+  "assets": {
+    "short_video_mp4": "https://api.grove.storage/aeaa497e82f68ce0fa88c98d8756d10cf83f796ed9fbdfc6c0f208b004a89d8f",
+    "youtube_shorts_thumbnail": "https://api.grove.storage/85f53d33c1c47e5cfbad74d9bf3a24ec8abebcbd59f1da3b31c77e5f8355577b",
+    "master_chart_png": "https://api.grove.storage/304b668b61568b10aa33e47674ffbf954266e474ee6fa13aa83bcd6b205f506e",
+    "devto_cover_png": "https://api.grove.storage/b82273cd6b751acaf2e759ed77924a9b7dd0b3464d48525d0718b3b296590b11"
+  },
+  "channels": {
+    "devto": "https://dev.to/alphahubdesk/who-makes-the-most-money-in-crypto-track-stablecoin-yield-vs-dex-fees-in-45-lines-of-python-53e0",
+    "telegram_video": "https://t.me/alphahubdesk/21",
+    "telegram_brief": "https://t.me/alphahubdesk/22",
+    "bluesky_thread": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5n2zdumzv2l",
+    "lens": {
+      "signalmatrix": "https://hey.xyz/posts/30cqm7dntfvt4jj9jdb",
+      "whaleradar_hq": "https://hey.xyz/posts/35ea4rz4ph1xgqdca90",
+      "ai_agents": "https://hey.xyz/posts/3pnwnkgt4rbcxwg4fz1",
+      "nexusprime": "https://hey.xyz/posts/2hytc18ypjm2an17qa3",
+      "alphaairdrops": "https://hey.xyz/posts/14wqmb1hj9029gb92yw"
+    }
+  }
+}
