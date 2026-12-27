@@ -4,6 +4,8 @@
 
 Field notes on emerging markets — **Perp DEXs**, **tokenized RWAs**, **macro liquidity**, and **prediction venues**. Live public data, plain language, zero paid promos.
 
+> **Operating Standard:** See [`PLAYBOOK.md`](PLAYBOOK.md) — permanent growth strategy, anti-spam rules & 30/60/90-day gates.
+
 | Channel | Handle / Link | Format |
 | :--- | :--- | :--- |
 | **YouTube** | [@alphahubdesk](https://youtube.com/@alphahubdesk) | Evergreen visual Shorts & deep explainers |
