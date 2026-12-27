@@ -1,11 +1,11 @@
-# Alpha Hub — Final Master Operating Playbook (`v2.0` · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v2.1` · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
 > Never skip the Pre-Flight Gates. Never change cadence or drift back to spam without updating this file.
 > If any request harms reach, triggers spam filters, or violates quality, **push back honestly with data.**
 
-**Version:** `v2.0 (FINAL)` · **Locked:** `2026-12-27 UTC`  
+**Version:** `v2.1 (FINAL)` · **Locked:** `2026-12-27 UTC`  
 **Brand:** `Alpha Hub` · **Handle:** `alphahubdesk` · **Hub:** `https://alphahubdesk.github.io`  
 **Budget:** `$0` · **Timezone Anchor:** Afghanistan Time (`AFT = UTC+4:30`; US Winter `PST = UTC-8 / EST = UTC-5`). *Shift all AFT slots ~1 hour earlier during US Daylight Saving Time (Mar–Nov).*
 
@@ -105,5 +105,35 @@
 - [ ] **Bluesky:** Verify handle `alphahubdesk.github.io` in Settings → Handle.
 - [ ] **Telegram:** Enable linked Discussion Group for member comments.
 - [ ] **Lens (`hey.xyz`):** Add `· Part of Alpha Hub` to each of the 5 account bios.
+
+---
+
+## 7. Engagement, Strategic Commenting & Safe Follow Policy (`v2.1` — NO Auto-Reply Bots, NO Follow/Unfollow Churn)
+
+### A. Why Automated Bots & Follow/Unfollow Churn Are STRICTLY BANNED
+- **NO auto-reply bots:** High risk of YouTube/Dev.to key flags, Bluesky public blocks/labelers, permanent on-chain Lens spam marks, and embarrassing replies to trolls/scammers. **Every reply is human-approved/handled during check-ins.**
+- **NO follow/unfollow churn ("follow X, unfollow if no follow-back"):** Explicitly penalized in 2025–2026 across ALL networks:
+  - **YouTube:** *Engagement Manipulation* policy → sub purges, demonetization, or **permanent channel termination**.
+  - **Bluesky:** Rolling write-budget rate limits + community spam labelers.
+  - **Dev.to:** Shadowban from feeds/tags or account termination.
+  - **Lens v3 (×5):** Every follow/unfollow is an **on-chain transaction** — churn loops permanently stain wallets as Sybil/bot clusters.
+
+### B. Comment Reply SLA (Comments On OUR Posts)
+- **Active check-in windows (`10:30`, `16:30–18:30`, `22:30 AFT`):** Target **< 1–2 hours**; never leave a real human comment unanswered past **12–24 hours**.
+- **Quality standard:** Natural, warm, specific to the commenter's point, add **1 concrete number or helpful follow-up question**. **Zero copy-paste, zero unsolicited links.**
+
+### C. Strategic Value-Commenting Under Respected / Big Accounts (Highest-ROI Organic Growth)
+- **Golden SLA Window:** Comment within **15–30 minutes** of a target account posting (early thoughtful comments lock into top visibility slots).
+- **What wins:** One sharp live data point, a concise TL;DR/timestamp summary (YouTube), a cleaner edge-case code fix (Dev.to), or a respectful counterpoint (Bluesky/Lens).
+- **What is banned:** *"Great post!"*, *"Nice!"*, promo links, or copy-paste templates.
+- **Daily / Weekly Safe Caps:**
+  - **Bluesky:** `3–5` thoughtful replies/day under real crypto/macro/quant builders.
+  - **YouTube:** `2–3` helpful comments/day under newly uploaded finance/crypto videos (manual from phone).
+  - **Dev.to:** `1–2` technical peer comments/week under trending Python/API posts.
+  - **Lens v3 (×5):** `2+` real niche comments per account per week inside each account's exact bio.
+
+### D. Safe Organic Follow Policy (Quality Over Churn)
+- **Max genuine follows:** **2–3 relevant accounts/platform/day** (only creators whose content you genuinely read or reply to).
+- **Zero forced unfollow loops.** Clean up only truly inactive/spam accounts manually every few months (never in bulk batches).
 
 *Sources verified `2026-12-27`: YouTube Shorts retention/loop/no-quota-penalty/Finance RPM & optimal EST/UTC windows; DEV.to spam-velocity/tag/SEO/reading-hour benchmarks; Bluesky AT Protocol public blocks/labelers/3:1 replies/Custom Feeds/Starter Packs & peak times; Lens Chain vs Bluesky/Farcaster active wallet scale & on-chain Sybil detection; Telegram push-fatigue/silent-message/forward-chain & optimal check-in windows.*
