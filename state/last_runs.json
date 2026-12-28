@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-28T10:02:14Z",
+  "last_updated_utc": "2026-12-28T13:23:49Z",
   "today_aft_date": "2026-12-28",
   "completed_slots": {
     "youtube": {
       "date_aft": "2026-12-28",
       "utc": "2026-12-28T10:01:28Z",
       "url": "https://youtube.com/shorts/uR3PH254OQc",
-      "status": "processed_scheduled",
+      "status": "live_verified",
       "publish_at_utc": "2026-12-28T13:00:00Z",
-      "playlist_id": "PLLs4HYPoHEZM"
+      "playlist_id": "PLLs4HYPoHEZM",
+      "comment_id": "Ugx2HMKH7vgt5MxChuN4AaABAg"
     },
     "devto": {
       "date_aft": "2026-12-27",
@@ -17,9 +18,9 @@
       "url": "https://dev.to/alphahubdesk/who-makes-the-most-money-in-crypto-track-stablecoin-yield-vs-dex-fees-in-45-lines-of-python-53e0"
     },
     "telegram": {
-      "date_aft": "2026-12-27",
-      "utc": "2026-12-27T07:09:30Z",
-      "url": "https://t.me/alphahubdesk/22"
+      "date_aft": "2026-12-28",
+      "utc": "2026-12-28T13:24:00Z",
+      "url": "https://t.me/alphahubdesk/24"
     },
     "bluesky": {
       "date_aft": "2026-12-27",
@@ -27,9 +28,9 @@
       "url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5n2zdumzv2l"
     },
     "lens_signalmatrix": {
-      "date_aft": "2026-12-27",
-      "utc": "2026-12-27T07:11:53Z",
-      "url": "https://hey.xyz/posts/30cqm7dntfvt4jj9jdb"
+      "date_aft": "2026-12-28",
+      "utc": "2026-12-28T13:23:49Z",
+      "url": "https://hey.xyz/posts/1k0yjd0aj40k1y4ftf8"
     },
     "lens_whaleradar_hq": {
       "date_aft": "2026-12-28",
@@ -52,11 +53,6 @@
       "url": "https://hey.xyz/posts/14wqmb1hj9029gb92yw"
     }
   },
-  "last_any_lens_post_utc": "2026-12-28T08:52:17Z",
-  "pending_youtube_check": {
-    "video_id": "uR3PH254OQc",
-    "publish_at_aft": "2026-12-28 17:30 AFT",
-    "action_after_public": "Verify oEmbed 200 + post 1st engagement comment during Block 3 (17:30-19:30 AFT).",
-    "cleanup_note": "Old failed upload KqCFGeLPXuo can be deleted manually in YouTube Studio."
-  }
+  "last_any_lens_post_utc": "2026-12-28T13:23:49Z",
+  "notes": "Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio."
 }
