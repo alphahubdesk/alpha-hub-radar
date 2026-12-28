@@ -1,11 +1,11 @@
-# Alpha Hub — Final Master Operating Playbook (`v2.3` · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v2.4` · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
 > Never skip the Pre-Flight Gates. Never change cadence or drift back to spam without updating this file.
 > If any request harms reach, triggers spam filters, or violates quality, **push back honestly with data.**
 
-**Version:** `v2.3 (FINAL)` · **Locked:** `2026-12-27 UTC`  
+**Version:** `v2.4 (FINAL)` · **Locked:** `2026-12-27 UTC`  
 **Brand:** `Alpha Hub` · **Handle:** `alphahubdesk` · **Hub:** `https://alphahubdesk.github.io`  
 **Budget:** `$0` · **Timezone Anchor:** Afghanistan Time (`AFT = UTC+4:30`; US Winter `PST = UTC-8 / EST = UTC-5`). *Shift all AFT slots ~1 hour earlier during US Daylight Saving Time (Mar–Nov).*
 
@@ -138,7 +138,7 @@
 
 ---
 
-## 8. Rare, Institutional-Grade Content Formula & Strict Live-Slot Gate (`v2.3`)
+## 8. Rare, Institutional-Grade Content Formula & Strict Live-Slot Gate (`v2.4`)
 
 ### A. Strict Live-Clock Execution Gate (`NO SLOT = NO POST`)
 1. Fetch **real live UTC time** (e.g., from HTTP `Date` header or system UTC clock) and convert to **Afghanistan Time (`AFT = UTC+4:30`)**.
@@ -164,5 +164,10 @@ Every single post, video, chart, or tutorial must combine ALL 4 layers — if it
 ### C. State Logging After Every Completed Slot
 - Update **`state/last_runs.json`** on GitHub with the exact UTC timestamp, date (`AFT`), slot key, and live published URL.
 - Clean up ALL `/tmp` and `./.tmp_*` temporary files so the workspace remains 100% spotless.
+
+### D. Mandatory Every-Run All-Platform Comment Sweep (`v2.4`)
+- **On EVERY single run (whether a post slot is due OR not due):** sweep incoming comments/replies/mentions across **ALL reachable accounts** — Bluesky notifications, ALL Dev.to articles, recent posts on ALL 5 Lens accounts, and YouTube comments (whenever quota is open after `12:30 PM AFT`; Telegram once Discussion Group is enabled).
+- **Draft ONLY — never auto-send replies** without operator approval (unless user explicitly says send).
+- Always report unanswered human comments clearly with ready-to-approve natural draft replies.
 
 *Sources verified `2026-12-27`: YouTube Shorts retention/loop/no-quota-penalty/Finance RPM & optimal EST/UTC windows; DEV.to spam-velocity/tag/SEO/reading-hour benchmarks; Bluesky AT Protocol public blocks/labelers/3:1 replies/Custom Feeds/Starter Packs & peak times; Lens Chain vs Bluesky/Farcaster active wallet scale & on-chain Sybil detection; Telegram push-fatigue/silent-message/forward-chain & optimal check-in windows.*
