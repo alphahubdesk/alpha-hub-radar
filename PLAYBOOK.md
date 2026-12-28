@@ -171,3 +171,5 @@ Every single post, video, chart, or tutorial must combine ALL 4 layers — if it
 - Always report unanswered human comments clearly with ready-to-approve natural draft replies.
 
 *Sources verified `2026-12-27`: YouTube Shorts retention/loop/no-quota-penalty/Finance RPM & optimal EST/UTC windows; DEV.to spam-velocity/tag/SEO/reading-hour benchmarks; Bluesky AT Protocol public blocks/labelers/3:1 replies/Custom Feeds/Starter Packs & peak times; Lens Chain vs Bluesky/Farcaster active wallet scale & on-chain Sybil detection; Telegram push-fatigue/silent-message/forward-chain & optimal check-in windows.*
+
+> **Known Gateway Bug (2026-12-28):** `/api/lens/post` ignored `commentOn: { post: id }` and created standalone posts instead of threaded replies. Always check `commentOn` via GraphQL after posting; do NOT send Lens replies via `/api/lens/post` until Gateway explicitly supports threaded `commentOn`.
