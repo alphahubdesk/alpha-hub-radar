@@ -1,11 +1,11 @@
-# Alpha Hub — Final Master Operating Playbook (`v2.2` · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v2.3` · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
 > Never skip the Pre-Flight Gates. Never change cadence or drift back to spam without updating this file.
 > If any request harms reach, triggers spam filters, or violates quality, **push back honestly with data.**
 
-**Version:** `v2.2 (FINAL)` · **Locked:** `2026-12-27 UTC`  
+**Version:** `v2.3 (FINAL)` · **Locked:** `2026-12-27 UTC`  
 **Brand:** `Alpha Hub` · **Handle:** `alphahubdesk` · **Hub:** `https://alphahubdesk.github.io`  
 **Budget:** `$0` · **Timezone Anchor:** Afghanistan Time (`AFT = UTC+4:30`; US Winter `PST = UTC-8 / EST = UTC-5`). *Shift all AFT slots ~1 hour earlier during US Daylight Saving Time (Mar–Nov).*
 
@@ -138,13 +138,13 @@
 
 ---
 
-## 8. Rare, Institutional-Grade Content Formula & Strict Live-Slot Gate (`v2.2`)
+## 8. Rare, Institutional-Grade Content Formula & Strict Live-Slot Gate (`v2.3`)
 
 ### A. Strict Live-Clock Execution Gate (`NO SLOT = NO POST`)
 1. Fetch **real live UTC time** (e.g., from HTTP `Date` header or system UTC clock) and convert to **Afghanistan Time (`AFT = UTC+4:30`)**.
 2. Read **`PLAYBOOK.md`** AND **`state/last_runs.json`** (plus cross-check the target account's latest live post timestamp to guarantee **zero duplicates**).
 3. **Slot Matching Window:** A scheduled slot is **DUE** only if:
-   - Current AFT time is within **`-15 min` to `+45 min`** of that slot's scheduled time (e.g., `17:30` YouTube slot matches `17:15–18:15 AFT`), **AND**
+   - Current AFT time is within **`-30 min` to `+30 min`** (`±30 min`) of that slot's scheduled time (e.g., `10:30` slot matches `10:00–11:00 AFT`, `17:30` YouTube slot matches `17:00–18:00 AFT`), **AND**
    - That slot has **NOT** already executed on the same calendar date in `state/last_runs.json` (or live API).
    - **Dev.to** is ONLY due on **Tuesday, Wednesday, or Thursday** (`17:45–18:45 AFT`).
    - **Lens** enforces a hard **`>= 180 min` (3-hour)** gap from the most recent post on *any* other Alpha Hub Lens account.
