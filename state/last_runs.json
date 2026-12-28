@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-28T08:52:17Z",
+  "last_updated_utc": "2026-12-28T09:40:00Z",
   "today_aft_date": "2026-12-28",
   "completed_slots": {
     "youtube": {
@@ -49,5 +49,16 @@
       "url": "https://hey.xyz/posts/14wqmb1hj9029gb92yw"
     }
   },
-  "last_any_lens_post_utc": "2026-12-28T08:52:17Z"
+  "last_any_lens_post_utc": "2026-12-28T08:52:17Z",
+  "pending_youtube_check": {
+    "date_aft": "2026-12-28",
+    "video_id": "KqCFGeLPXuo",
+    "scheduled_utc": "2026-12-28T13:00:00Z",
+    "scheduled_aft": "2026-12-28 17:30 AFT",
+    "title": "90% of Real Money Bets the Fed Hikes in January #Shorts",
+    "playlist_id": "PLLs4HYPoHEZM",
+    "mp4_grove_url": "https://api.grove.storage/90fe8a31674720ad3414e657761d247dab1b0a29a5f6b35c1c08e35d0e3a323e",
+    "thumb_grove_url": "https://api.grove.storage/240997659c235aae27529ad615acf8b4d083524ccbd1a93cd0e1cda9e61326af",
+    "note": "Uploaded private + publishAt=13:00Z; API returned empty items during processing. Verify in YouTube Studio / Block 3 (17:30 AFT), add to playlist PLLs4HYPoHEZM, re-apply thumb after processed, and post 1st comment."
+  }
 }
