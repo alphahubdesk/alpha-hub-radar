@@ -1,11 +1,11 @@
-# Alpha Hub — Final Master Operating Playbook (`v2.5` · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v2.6` · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
 > Never skip the Pre-Flight Gates. Never change cadence or drift back to spam without updating this file.
 > If any request harms reach, triggers spam filters, or violates quality, **push back honestly with data.**
 
-**Version:** `v2.5 (FINAL)` · **Locked:** `2026-12-27 UTC`  
+**Version:** `v2.6 (FINAL)` · **Locked:** `2026-12-28 UTC`  
 **Brand:** `Alpha Hub` · **Handle:** `alphahubdesk` · **Hub:** `https://alphahubdesk.github.io`  
 **Budget:** `$0` · **Timezone Anchor:** Afghanistan Time (`AFT = UTC+4:30`; US Winter `PST = UTC-8 / EST = UTC-5`). *Shift all AFT slots ~1 hour earlier during US Daylight Saving Time (Mar–Nov).*
 
@@ -19,7 +19,8 @@
 | **12:30 PM** | `08:00` | *(System Reset)* | Daily | YouTube Data API quota resets (`00:00 PST`) — **never retry uploads before this** | Quota window opens |
 | **01:30 PM** | `09:00` | Lens `@nexusprime` | 1/day* | NY Fed SOFR, U.S. Treasury yields, tokenized RWAs (`ImageMetadata`) | EU macro session *(+3h gap from prev Lens)* |
 | **04:30 PM** | `12:00` | Lens `@signalmatrix` | 1/day* | Perp funding dispersion, OI/Vol, BTC mempool (`ImageMetadata`) | EU/US pre-open bridge *(+3h gap)* |
-| **05:30 PM** | `13:00` | **YouTube `@alphahubdesk`** | **1 Short/day** | **30–45s motion Short** + `405×720` centered `sardefault.jpg` (set **after** `processed`) | US morning market check + EU afternoon |
+| **01:00 PM** | `08:30` | **YouTube `@alphahubdesk` *(Upload & Schedule)*** | **1 Short/day** | Upload `30–45s` Short as **`private` + `publishAt=13:00 UTC` (`17:30 AFT`)** + `405×720` `sardefault.jpg` **after** `processed` + playlist | Fresh full daily quota + stress-free QA |
+| **05:30 PM** | `13:00` | **YouTube `@alphahubdesk` *(Auto-Publish)*** | Auto | YouTube automatically flips Short **public** *(post 1st comment + verify `oEmbed` `200` during `17:30–18:30 AFT`)* | US morning market check + EU afternoon |
 | **06:00 PM** | `13:30` | **Dev.to `@alphahubdesk`** | **2–3/wk (Tue, Wed, Thu)** | **Runnable Python code tutorial ONLY** (zero news recaps!) + embedded YouTube Short | US developer morning coffee + EU afternoon |
 | **06:30 PM** | `14:00` | **Telegram `@alphahubdesk`** | **1 brief/day** | Clean visual brief, zero raw URLs, `inline_keyboard` buttons *(+1 weekly poll)* | Global market check-in |
 | **07:30 PM** | `15:00` | Lens `@ai_agents` | 1/day* | Zero-key APIs, MCP / agent SDK benchmarks (`ImageMetadata`) | US dev workday start *(+3h gap)* |
@@ -52,8 +53,8 @@
 - **Pacing:** New visual beat / animation / number shift **every `5–7s`**. Clean payoff or seamless **loop** at end.
 - **Title:** `<= 60` chars, everyday curiosity + keyword + `#Shorts`. **Banned jargon in titles:** `OI/Vol`, `SOFR`, `APR`, `TVL`, `Perps`.
 - **Thumbnail:** `1280×720` with the ENTIRE mobile poster locked inside **`x=438..842, y=0..630`**. Apply/re-apply via `YOUTUBE_UPDATE_THUMBNAIL` **ONLY AFTER `uploadStatus === "processed"`**, then download & visually verify **`sardefault.jpg` (`405×720`)**!
-- **Required API Status Fields:** `privacyStatus: "public"`, `embeddable: true`, `publicStatsViewable: true`, `selfDeclaredMadeForKids: false`, `categoryId: "27"`, `defaultLanguage: "en"`, `defaultAudioLanguage: "en"`.
-- **Post-Upload:** Add to 1 of the 5 public playlists + post 1 engagement comment linking the matching Dev.to tutorial/Hub + verify public `oEmbed` returns `200`.
+- **Required API Status Fields (Scheduled Upload at `13:00 AFT`):** `privacyStatus: "private"`, `publishAt: "<YYYY-MM-DD>T13:00:00Z"` (`17:30 AFT` / `08:00 AM EST`), `embeddable: true`, `publicStatsViewable: true`, `selfDeclaredMadeForKids: false`, `categoryId: "27"`, `defaultLanguage: "en"`, `defaultAudioLanguage: "en"` *(use `"public"` directly only if uploading at/after `17:30 AFT`)*.
+- **Post-Upload:** Immediately add to 1 of the 5 public playlists + verify `sardefault.jpg` **after** `processed`. Once YouTube auto-publishes at **`17:30 AFT`** (check during **`17:30–18:30 AFT`** / Telegram run), post 1 engagement comment linking the matching Dev.to tutorial/Hub + verify public `oEmbed` returns `200`.
 
 ### Dev.to (`@alphahubdesk`)
 - Search-intent title solving one clear developer problem; 2–3 sentence problem/outcome intro.
@@ -138,17 +139,17 @@
 
 ---
 
-## 8. Rare, Institutional-Grade Content Formula & Strict Live-Slot Gate (`v2.5`)
+## 8. Rare, Institutional-Grade Content Formula & Strict Live-Slot Gate (`v2.6`)
 
 ### A. Strict Live-Clock Execution Gate (`NO SLOT = NO POST`)
 1. Fetch **real live UTC time** (e.g., from HTTP `Date` header or system UTC clock) and convert to **Afghanistan Time (`AFT = UTC+4:30`)**.
 2. Read **`PLAYBOOK.md`** AND **`state/last_runs.json`** (plus cross-check the target account's latest live post timestamp to guarantee **zero duplicates**).
 3. **Slot Matching Window:** A scheduled slot is **DUE** only if:
-   - Current AFT time is within **`-30 min` to `+30 min`** (`±30 min`) of that slot's scheduled time (e.g., `10:30` slot matches `10:00–11:00 AFT`, `17:30` YouTube slot matches `17:00–18:00 AFT`), **AND**
+   - Current AFT time is within **`-30 min` to `+30 min`** (`±30 min`) of that slot's scheduled time (e.g., `10:30` slot matches `10:00–11:00 AFT`, `13:00` YouTube upload/schedule slot matches `12:30–13:30 AFT` and auto-publishes at `17:30 AFT`), **AND**
    - That slot has **NOT** already executed on the same calendar date in `state/last_runs.json` (or live API).
    - **Dev.to** is ONLY due on **Tuesday, Wednesday, or Thursday** (`17:45–18:45 AFT`).
    - **Lens** enforces a hard **`>= 180 min` (3-hour)** gap from the most recent post on *any* other Alpha Hub Lens account.
-   - **YouTube** is NEVER attempted before **`12:30 PM AFT` (`08:00 UTC`)**.
+   - **YouTube** is NEVER attempted before **`12:30 PM AFT` (`08:00 UTC`)**; standard upload/schedule window is **`12:30–13:30 AFT`**, auto-publishing at **`17:30 AFT` (`13:00 UTC`)**, with first-comment + `oEmbed` check in **`17:30–18:30 AFT`**.
 4. **If NO slot is currently due:**
    - **STOP IMMEDIATELY — publish ZERO posts.**
    - Check incoming unanswered comments/mentions across active accounts (draft suggested replies ONLY — never auto-send without approval unless explicitly instructed).
@@ -172,4 +173,4 @@ Every single post, video, chart, or tutorial must combine ALL 4 layers — if it
 
 *Sources verified `2026-12-27`: YouTube Shorts retention/loop/no-quota-penalty/Finance RPM & optimal EST/UTC windows; DEV.to spam-velocity/tag/SEO/reading-hour benchmarks; Bluesky AT Protocol public blocks/labelers/3:1 replies/Custom Feeds/Starter Packs & peak times; Lens Chain vs Bluesky/Farcaster active wallet scale & on-chain Sybil detection; Telegram push-fatigue/silent-message/forward-chain & optimal check-in windows.*
 
-> **Known Gateway Bug (2026-12-28):** `/api/lens/post` ignored `commentOn: { post: id }` and created standalone posts instead of threaded replies. Always check `commentOn` via GraphQL after posting; do NOT send Lens replies via `/api/lens/post` until Gateway explicitly supports threaded `commentOn`.
+> **Gateway Lens v3 Update (2026-12-28):** `/api/lens/post` ignores `commentOn` — NEVER send Lens replies there. Use **`/api/lens/action`** instead (supports `feed`, `notifications`, `comment`, `repost`, `follow`, `unfollow`, and `delete-post`), and still verify `commentOn` via GraphQL after posting any reply.
