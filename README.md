@@ -4,7 +4,7 @@
 
 Field notes on emerging markets — **Perp DEXs**, **tokenized RWAs**, **macro liquidity**, and **prediction venues**. Live public data, plain language, zero paid promos.
 
-> **Operating Standard (`v2.2 LOCKED`):** See [`PLAYBOOK.md`](PLAYBOOK.md) — final 24-hour staggered AFT schedule, anti-spam rules & 30/60/90-day gates.
+> **Operating Standard (`v2.3 LOCKED`):** See [`PLAYBOOK.md`](PLAYBOOK.md) — final 24-hour staggered AFT schedule, anti-spam rules & 30/60/90-day gates.
 
 | Channel | Handle / Link | Format |
 | :--- | :--- | :--- |
