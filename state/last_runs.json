@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-28T13:23:49Z",
-  "today_aft_date": "2026-12-28",
+  "last_updated_utc": "2026-12-29T05:34:00Z",
+  "today_aft_date": "2026-12-29",
   "completed_slots": {
     "youtube": {
       "date_aft": "2026-12-28",
@@ -23,9 +23,9 @@
       "url": "https://t.me/alphahubdesk/24"
     },
     "bluesky": {
-      "date_aft": "2026-12-27",
-      "utc": "2026-12-27T07:10:01Z",
-      "url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5n2zdumzv2l"
+      "date_aft": "2026-12-29",
+      "utc": "2026-12-29T05:34:03.407Z",
+      "url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5rwlqo5gj2c"
     },
     "lens_signalmatrix": {
       "date_aft": "2026-12-28",
@@ -38,9 +38,9 @@
       "url": "https://hey.xyz/posts/83s0p5y8y02pa6re32"
     },
     "lens_ai_agents": {
-      "date_aft": "2026-12-27",
-      "utc": "2026-12-27T07:11:53Z",
-      "url": "https://hey.xyz/posts/3pnwnkgt4rbcxwg4fz1"
+      "date_aft": "2026-12-29",
+      "utc": "2026-12-29T05:33:57Z",
+      "url": "https://hey.xyz/posts/3qxvdgzs1k03as5jtyz"
     },
     "lens_nexusprime": {
       "date_aft": "2026-12-28",
@@ -53,6 +53,6 @@
       "url": "https://hey.xyz/posts/14wqmb1hj9029gb92yw"
     }
   },
-  "last_any_lens_post_utc": "2026-12-28T13:23:49Z",
+  "last_any_lens_post_utc": "2026-12-29T05:33:57Z",
   "notes": "Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio."
 }
