@@ -32,26 +32,26 @@ Field notes on emerging markets — **Perp DEXs**, **tokenized RWAs**, **macro l
 ---
 
 <!-- LIVE:START -->
-**Auto-updated:** `2026-12-27 20:51 UTC` via GitHub Actions · [Raw JSON](snapshots/latest.json) · [RSS Feed](feed.xml)
+**Auto-updated:** `2026-12-29 15:18 UTC` via GitHub Actions · [Raw JSON](snapshots/latest.json) · [RSS Feed](feed.xml)
 
-**Chain TVL:** Ethereum `$34.09B` · Base `$4.238B` · Solana `$4.129B` (Base leads Solana by `+109M`) · HL L1 `$2.36B`
+**Chain TVL:** Ethereum `$33.06B` · Base `$4.103B` · Solana `$4.085B` (Base leads Solana by `+18M`) · HL L1 `$2.31B`
 
 | Perp | Mark | Funding APR | OI | 24h Vol | OI/Vol |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| **HYPE** | `$69.79` | `+10.95%` | `$1,328.0M` | `$110.8M` | **`11.98x`** |
-| **SOL** | `$60.56` | `+7.33%` | `$297.9M` | `$88.5M` | **`3.37x`** |
-| **ETH** | `$1,594.20` | `+10.95%` | `$1,054.3M` | `$354.5M` | **`2.97x`** |
-| **BTC** | `$49,822.00` | `+10.95%` | `$2,534.4M` | `$1,735.3M` | **`1.46x`** |
+| **HYPE** | `$67.66` | `-21.31%` | `$1,280.6M` | `$175.2M` | **`7.31x`** |
+| **SOL** | `$59.62` | `+10.95%` | `$293.3M` | `$77.8M` | **`3.77x`** |
+| **ETH** | `$1,547.60` | `+10.95%` | `$1,041.9M` | `$438.8M` | **`2.37x`** |
+| **BTC** | `$48,287.60` | `+10.95%` | `$2,632.9M` | `$2,476.7M` | **`1.06x`** |
 
 | Protocol | 7d Fee Chg | 24h Fees | 30d Fees |
 | :--- | ---: | ---: | ---: |
-| **Hyperliquid Spot Orderbook** | `-27.9%` | `$33,812` | `$2,907,320` |
-| **Hyperliquid Outcomes** | `+27.6%` | `$9,049` | `$216,128` |
-| **Hyperliquid Perps** | `-27.0%` | `$1,634,081` | `$108,365,072` |
-| **Aster Perps** | `-36.9%` | `$93,408` | `$5,354,631` |
-| **Lighter Perps** | `-11.5%` | `$86,707` | `$5,282,030` |
-| **edgeX V2** | `-55.1%` | `$26,297` | `$2,791,129` |
-| **Ondo Global Markets** | `-68.4%` | `$452` | `$77,648` |
+| **Hyperliquid Spot Orderbook** | `+7.4%` | `$47,404` | `$2,788,579` |
+| **Hyperliquid Outcomes** | `+20.6%` | `$6,527` | `$211,044` |
+| **Hyperliquid Perps** | `-4.9%` | `$2,581,300` | `$107,979,132` |
+| **Aster Perps** | `-17.7%` | `$126,344` | `$5,388,318` |
+| **Lighter Perps** | `-32.9%` | `$201,061` | `$5,383,470` |
+| **edgeX V2** | `-15.5%` | `$59,665` | `$2,833,344` |
+| **Ondo Global Markets** | `-8.1%` | `$9,257` | `$88,124` |
 <!-- LIVE:END -->
 
 ---
