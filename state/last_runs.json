@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-29T05:34:00Z",
+  "last_updated_utc": "2026-12-29T10:17:56Z",
   "today_aft_date": "2026-12-29",
   "completed_slots": {
     "youtube": {
-      "date_aft": "2026-12-28",
-      "utc": "2026-12-28T10:01:28Z",
-      "url": "https://youtube.com/shorts/uR3PH254OQc",
-      "status": "live_verified",
-      "publish_at_utc": "2026-12-28T13:00:00Z",
-      "playlist_id": "PLLs4HYPoHEZM",
-      "comment_id": "Ugx2HMKH7vgt5MxChuN4AaABAg"
+      "date_aft": "2026-12-29",
+      "utc": "2026-12-29T10:17:22Z",
+      "url": "https://youtube.com/shorts/Qmpg_icPPmY",
+      "status": "scheduled_processed",
+      "publish_at_utc": "2026-12-29T13:00:00Z",
+      "playlist_id": "PLDZiF0C7J4x4"
     },
     "devto": {
       "date_aft": "2026-12-27",
@@ -48,11 +47,11 @@
       "url": "https://hey.xyz/posts/1smtfemevsx9m01q08y"
     },
     "lens_alphaairdrops": {
-      "date_aft": "2026-12-27",
-      "utc": "2026-12-27T07:11:53Z",
-      "url": "https://hey.xyz/posts/14wqmb1hj9029gb92yw"
+      "date_aft": "2026-12-29",
+      "utc": "2026-12-29T10:09:52Z",
+      "url": "https://hey.xyz/posts/1wtfb4x2ep6knm81m7q"
     }
   },
-  "last_any_lens_post_utc": "2026-12-29T05:33:57Z",
+  "last_any_lens_post_utc": "2026-12-29T10:09:52Z",
   "notes": "Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio."
 }
