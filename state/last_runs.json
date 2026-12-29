@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-29T10:17:56Z",
+  "last_updated_utc": "2026-12-29T14:06:34Z",
   "today_aft_date": "2026-12-29",
   "completed_slots": {
     "youtube": {
@@ -12,14 +12,14 @@
       "playlist_id": "PLDZiF0C7J4x4"
     },
     "devto": {
-      "date_aft": "2026-12-27",
-      "utc": "2026-12-27T07:09:07Z",
-      "url": "https://dev.to/alphahubdesk/who-makes-the-most-money-in-crypto-track-stablecoin-yield-vs-dex-fees-in-45-lines-of-python-53e0"
+      "date_aft": "2026-12-29",
+      "utc": "2026-12-29T14:06:34Z",
+      "url": "https://dev.to/alphahubdesk/track-us-debt-vs-global-exports-in-45-lines-of-python-zero-api-keys-39gl"
     },
     "telegram": {
-      "date_aft": "2026-12-28",
-      "utc": "2026-12-28T13:24:00Z",
-      "url": "https://t.me/alphahubdesk/24"
+      "date_aft": "2026-12-29",
+      "utc": "2026-12-29T14:06:34Z",
+      "url": "https://t.me/alphahubdesk/26"
     },
     "bluesky": {
       "date_aft": "2026-12-29",
@@ -32,9 +32,9 @@
       "url": "https://hey.xyz/posts/1k0yjd0aj40k1y4ftf8"
     },
     "lens_whaleradar_hq": {
-      "date_aft": "2026-12-28",
-      "utc": "2026-12-28T05:42:10Z",
-      "url": "https://hey.xyz/posts/83s0p5y8y02pa6re32"
+      "date_aft": "2026-12-29",
+      "utc": "2026-12-29T14:06:34Z",
+      "url": "https://hey.xyz/posts/3zj7q7kdthbpm66pjv9"
     },
     "lens_ai_agents": {
       "date_aft": "2026-12-29",
@@ -52,6 +52,6 @@
       "url": "https://hey.xyz/posts/1wtfb4x2ep6knm81m7q"
     }
   },
-  "last_any_lens_post_utc": "2026-12-29T10:09:52Z",
+  "last_any_lens_post_utc": "2026-12-29T14:06:34Z",
   "notes": "Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio."
 }
