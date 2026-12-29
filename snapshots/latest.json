@@ -1,6 +1,6 @@
 {
   "source": "Alpha Hub Automated Radar",
-  "timestamp_utc": "2026-12-29T15:18:47Z",
+  "timestamp_utc": "2026-12-29T22:18:43Z",
   "defillama_fees": {
     "hyperliquid_spot_orderbook": {
       "name": "Hyperliquid Spot Orderbook",
@@ -28,11 +28,11 @@
     },
     "aster_perps": {
       "name": "Aster Perps",
-      "fees_24h": 126344.0,
+      "fees_24h": 133831.0,
       "fees_7d": 1071741.0,
       "fees_30d": 5388318.0,
-      "change_1d_pct": 2.53,
-      "change_7d_pct": -17.72
+      "change_1d_pct": 8.61,
+      "change_7d_pct": -12.84
     },
     "lighter_perps": {
       "name": "Lighter Perps",
@@ -60,41 +60,41 @@
     }
   },
   "chain_tvl_usd_b": {
-    "Base": 4.103,
-    "BSC": 3.546,
-    "Arbitrum": 1.102,
-    "Hyperliquid L1": 2.315,
-    "Ethereum": 33.063,
-    "Solana": 4.085
+    "Arbitrum": 1.095,
+    "Base": 4.086,
+    "BSC": 3.522,
+    "Hyperliquid L1": 2.252,
+    "Ethereum": 32.814,
+    "Solana": 4.088
   },
   "hyperliquid_perps": {
     "BTC": {
-      "mark": 48287.6,
+      "mark": 48171.0,
       "funding_apr_pct": 10.95,
-      "oi_usd_m": 2632.89,
-      "vol_24h_usd_m": 2476.68,
-      "oi_to_vol": 1.06
+      "oi_usd_m": 2670.04,
+      "vol_24h_usd_m": 2485.11,
+      "oi_to_vol": 1.07
     },
     "ETH": {
-      "mark": 1547.6,
+      "mark": 1540.9,
       "funding_apr_pct": 10.95,
-      "oi_usd_m": 1041.9,
-      "vol_24h_usd_m": 438.76,
-      "oi_to_vol": 2.37
+      "oi_usd_m": 1033.52,
+      "vol_24h_usd_m": 528.95,
+      "oi_to_vol": 1.95
     },
     "SOL": {
-      "mark": 59.615,
+      "mark": 59.459,
       "funding_apr_pct": 10.95,
-      "oi_usd_m": 293.3,
-      "vol_24h_usd_m": 77.78,
-      "oi_to_vol": 3.77
+      "oi_usd_m": 291.27,
+      "vol_24h_usd_m": 83.12,
+      "oi_to_vol": 3.5
     },
     "HYPE": {
-      "mark": 67.664,
-      "funding_apr_pct": -21.31,
-      "oi_usd_m": 1280.6,
-      "vol_24h_usd_m": 175.19,
-      "oi_to_vol": 7.31
+      "mark": 65.298,
+      "funding_apr_pct": 10.95,
+      "oi_usd_m": 1250.68,
+      "vol_24h_usd_m": 484.69,
+      "oi_to_vol": 2.58
     }
   },
   "disclaimer": "Data only, not financial advice."
