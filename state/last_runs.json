@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-29T14:06:34Z",
-  "today_aft_date": "2026-12-29",
+  "last_updated_utc": "2026-12-30T06:33:43Z",
+  "today_aft_date": "2026-12-30",
   "completed_slots": {
     "youtube": {
       "date_aft": "2026-12-29",
@@ -42,9 +42,9 @@
       "url": "https://hey.xyz/posts/3qxvdgzs1k03as5jtyz"
     },
     "lens_nexusprime": {
-      "date_aft": "2026-12-28",
-      "utc": "2026-12-28T08:52:17Z",
-      "url": "https://hey.xyz/posts/1smtfemevsx9m01q08y"
+      "date_aft": "2026-12-30",
+      "utc": "2026-12-30T06:33:43Z",
+      "url": "https://hey.xyz/posts/1na5dcns4xz5xk8bxem"
     },
     "lens_alphaairdrops": {
       "date_aft": "2026-12-29",
@@ -52,6 +52,6 @@
       "url": "https://hey.xyz/posts/1wtfb4x2ep6knm81m7q"
     }
   },
-  "last_any_lens_post_utc": "2026-12-29T14:06:34Z",
-  "notes": "Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio."
+  "last_any_lens_post_utc": "2026-12-30T06:33:43Z",
+  "notes": "Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio. Pending after 12:30 AFT (08:00 UTC) Wed Dec 30: fix YT Short #004 (Qmpg_icPPmY) embeddable=true + 1st comment, then YT Short #005. Next Lens unlocks 14:04 AFT (09:34 UTC) -> @signalmatrix."
 }
