@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-30T13:21:10Z",
+  "last_updated_utc": "2026-12-30T13:57:00Z",
   "today_aft_date": "2026-12-30",
   "completed_slots": {
     "youtube": {
       "date_aft": "2026-12-30",
       "utc": "2026-12-30T09:40:13Z",
       "url": "https://youtube.com/shorts/jIbJoDFxIdA",
-      "status": "public_verified_oembed_200",
+      "status": "public_oembed_200",
       "publish_at_utc": "2026-12-30T13:00:00Z",
       "playlist_id": "PLSB9m_gK2ul4",
       "embeddable": true,
@@ -15,13 +15,14 @@
     },
     "devto": {
       "date_aft": "2026-12-30",
-      "utc": "2026-12-30T13:20:45Z",
+      "utc": "2026-12-30T13:21:00Z",
       "url": "https://dev.to/alphahubdesk/track-public-companies-bitcoin-losses-vs-perp-futures-in-48-lines-of-python-zero-api-keys-5e61"
     },
     "telegram": {
       "date_aft": "2026-12-30",
-      "utc": "2026-12-30T13:21:00Z",
-      "url": "https://t.me/alphahubdesk/28"
+      "utc": "2026-12-30T13:57:00Z",
+      "url": "https://t.me/alphahubdesk/28",
+      "design": "v3.2_cinematic_editorial"
     },
     "bluesky": {
       "date_aft": "2026-12-29",
@@ -55,5 +56,6 @@
     }
   },
   "last_any_lens_post_utc": "2026-12-30T13:21:10Z",
-  "notes": "Short #005 (jIbJoDFxIdA) auto-published public at 17:30 AFT (oEmbed 200); YT Data API hit quotaExceeded at 17:49 AFT so post 1st comment on jIbJoDFxIdA tomorrow after 12:30 AFT reset (linking Dev.to 5415365). Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio. Night Block 4 (19:30-23:30 AFT): Bluesky (1 post + 3 replies). Next Lens unlocks 20:51 AFT (16:21Z) -> @alphaairdrops."
+  "notes": "PLAYBOOK v3.2 locked (Instrument Serif + Inter + JetBrains Mono via Headless Chromium 2x Retina). Telegram #28 upgraded in-place to v3.2. Short #005 (jIbJoDFxIdA) confirmed live oEmbed=200; add 1st comment tomorrow after 12:30 AFT (YT quotaExceeded today). Next: @ai_agents (unlocked 17:12 AFT) + Bluesky Block 4 (19:30-23:30 AFT).",
+  "design_standard": "PLAYBOOK v3.2 (Chromium 2x Retina \u00b7 Instrument Serif + Inter + JetBrains Mono \u00b7 60-30-10 obsidian/ivory/champagne-gold)"
 }
