@@ -123,6 +123,13 @@
   - **Dev.to:** `1000×420` @ 2× Retina **Option B** cover + clean Python tutorial.
   - **YouTube Shorts:** `1080×1920` frames + `1280×720` thumbnail (`405×720` center safe zone) built in **Option B**.
 
+
+- **Daily Visual Variety Rule (Locked — NEVER 7 Random Fonts/Themes!):**
+  - **What NEVER changes (instant 0.5-second brand recognition):** The **Option B 3-font pairing** (`Space Grotesk` + `Inter` + `JetBrains Mono`), deep velvet obsidian `#07090E`, top champagne-gold accent bar, and bottom-right **`[A] @alphahubdesk`** seal. *(Do NOT rotate 7 different fonts or palettes by weekday — inconsistent aesthetics destroy brand memory and trust.)*
+  - **What rotates smartly to keep every post fresh:**
+    - **Chart layout** matches the story (alternating: *side-by-side VS duel*, *clean SVG trend/area curve*, *proportional treemap/market-share blocks*, *ranked leaderboard with 1 giant hero stat*).
+    - **One secondary topic accent** alongside signature champagne gold `#EAB839`: ice-blue `#56B4E9` for AI/speed/infra · emerald `#34D399` for growth/inflows/profit · soft coral `#F05D5E` for losses/risk/outflows.
+
 ## 4. Pre-Flight Hard Gate Checklist (ALL 8 Must Pass)
 
 1. [ ] Slot matches the **24-hour AFT table** above (min `3h` between Lens accounts; YouTube after `12:30 PM AFT`).
