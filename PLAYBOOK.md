@@ -95,6 +95,12 @@
   4. **Permanent Alpha Hub Signature Seal:** Every single card carries the same recognizable frame — thin **top champagne-gold accent bar**, subtle uppercase eyebrow + date pill, and quiet **bottom-right gold `@alphahubdesk` seal** so viewers recognize the brand before reading the handle.
   5. **Luxury Breathing Room & Hairline Depth:** Generous outer padding, soft rounded surfaces (`14–20px`), `1px` translucent borders (`rgba(255,255,255,0.08)`), subtle inner glow — editorial calm, zero clutter.
 
+
+- **Native Text Typography Law (NO Fake Unicode Fonts!):**
+  - **BANNED:** Copy-paste mathematical Unicode "fancy fonts" (e.g., `𝐀𝐥𝐩𝐡𝐚`) — they break search/SEO, render as blank `□□□` boxes on older phones, fail screen readers, and look like spam bots.
+  - **Telegram World-Class HTML Template (Locked):** Always use native **Header (`<b>` + `<i>`)** → **Key Takeaway inside `<blockquote>`** → **3–4 crisp `▸` lines with `<code>` monospace numbers** → **Sources tucked cleanly inside `<blockquote expandable>`** → **1-line CTA + sleek `inline_keyboard` buttons** (zero raw URLs).
+  - **Cross-Platform Rule:** Plain standard ASCII/UTF-8 text + clean whitespace + short punchy lines everywhere (Bluesky, Lens, Dev.to, YouTube descriptions).
+
 ## 4. Pre-Flight Hard Gate Checklist (ALL 8 Must Pass)
 
 1. [ ] Slot matches the **24-hour AFT table** above (min `3h` between Lens accounts; YouTube after `12:30 PM AFT`).
