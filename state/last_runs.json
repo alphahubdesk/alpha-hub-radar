@@ -1,15 +1,17 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-30T06:33:43Z",
+  "last_updated_utc": "2026-12-30T09:41:25Z",
   "today_aft_date": "2026-12-30",
   "completed_slots": {
     "youtube": {
-      "date_aft": "2026-12-29",
-      "utc": "2026-12-29T10:17:22Z",
-      "url": "https://youtube.com/shorts/Qmpg_icPPmY",
+      "date_aft": "2026-12-30",
+      "utc": "2026-12-30T09:40:13Z",
+      "url": "https://youtube.com/shorts/jIbJoDFxIdA",
       "status": "scheduled_processed",
-      "publish_at_utc": "2026-12-29T13:00:00Z",
-      "playlist_id": "PLDZiF0C7J4x4"
+      "publish_at_utc": "2026-12-30T13:00:00Z",
+      "playlist_id": "PLSB9m_gK2ul4",
+      "embeddable": true,
+      "public_stats_viewable": true
     },
     "devto": {
       "date_aft": "2026-12-29",
@@ -27,9 +29,9 @@
       "url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5rwlqo5gj2c"
     },
     "lens_signalmatrix": {
-      "date_aft": "2026-12-28",
-      "utc": "2026-12-28T13:23:49Z",
-      "url": "https://hey.xyz/posts/1k0yjd0aj40k1y4ftf8"
+      "date_aft": "2026-12-30",
+      "utc": "2026-12-30T09:41:25Z",
+      "url": "https://hey.xyz/posts/dt3y21ez503ghda4vb"
     },
     "lens_whaleradar_hq": {
       "date_aft": "2026-12-29",
@@ -52,6 +54,6 @@
       "url": "https://hey.xyz/posts/1wtfb4x2ep6knm81m7q"
     }
   },
-  "last_any_lens_post_utc": "2026-12-30T06:33:43Z",
-  "notes": "Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio. Pending after 12:30 AFT (08:00 UTC) Wed Dec 30: fix YT Short #004 (Qmpg_icPPmY) embeddable=true + 1st comment, then YT Short #005. Next Lens unlocks 14:04 AFT (09:34 UTC) -> @signalmatrix."
+  "last_any_lens_post_utc": "2026-12-30T09:41:25Z",
+  "notes": "Fixed Short #004 (Qmpg_icPPmY): embeddable=true, publicStatsViewable=true, oEmbed=200, 1st comment UgwmCzg5sNtoFP0YSHN4AaABAg. Short #005 (jIbJoDFxIdA) scheduled 17:30 AFT (13:00Z) in PLSB9m_gK2ul4 (all 5 playlists populated). Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio. Next Lens unlocks 17:12 AFT (12:42Z) -> @ai_agents. Evening Block 3 (15:30-19:30 AFT): Dev.to Wed tutorial + Telegram + #005 1st comment after 17:30 AFT."
 }
