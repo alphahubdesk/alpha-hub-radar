@@ -1,4 +1,4 @@
-# Alpha Hub — Final Master Operating Playbook (`v3.2` · 4-BLOCK HUMAN-FIRST · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v3.3` · 4-BLOCK HUMAN-FIRST · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
@@ -81,25 +81,47 @@
 ---
 
 
-### 3B. Cinematic Editorial Brand Design System (`v3.2` — LOCKED)
-> **Why `v3.2` replaces raw ImageMagick text layouts:** Every visual card (Telegram, Lens ×5, Dev.to cover, Bluesky chart, YouTube Short frames & mobile thumbnails) is rendered through **Headless Chromium HTML/CSS/SVG at 2× Retina (`deviceScaleFactor: 2`)** — zero manual coordinate collisions, velvety obsidian lighting, hairline glass borders, smooth SVG curves, and unmistakable magazine-grade brand polish.
+### 3B. Locked Brand Design System — Option B (`v3.3` · PERMANENTLY LOCKED · NEVER CHANGE)
+> **Operator Sign-Off (`2026-12-30`):** Both the **Option B Modern Geometric Poster System** AND the **exact Telegram HTML Text Template** below are **100% permanently locked across ALL Alpha Hub platforms** (`Telegram`, `Lens ×5`, `Bluesky`, `Dev.to covers`, `YouTube Shorts & mobile thumbnails`). **Do NOT change fonts, layout structure, or template without explicit operator approval.**
 
-- **Locked 3-Font Cinematic Hierarchy (100% Free & Open-Source):**
-  1. **Headlines / Editorial Authority:** **`Instrument Serif`** *(alt: `Newsreader` · offline fallback: `Noto Serif Display`)* — tight editorial tracking (`-0.02em`), high-contrast serif prestige (*Financial Times / Economist* feel).
-  2. **UI / Short Labels / Body:** **`Inter`** *(alt: `Plus Jakarta Sans` · offline fallback: `Noto Sans Display`)* — ultra-clean mobile legibility (*Stripe / Linear* feel).
-  3. **Numbers / Tickers / Sources / Metrics:** **`JetBrains Mono`** with **`font-variant-numeric: tabular-nums`** — razor-straight aligned financial columns.
-- **The 5 Unbreakable Alpha Hub Brand Rules:**
-  1. **`60-30-10` Color Law:** `60%` deep velvet obsidian (`#07090E` with subtle radial ambient depth) · `30%` warm ivory (`#F7F4EC` / muted slate `#8E9AAF`) · `10%` **champagne gold (`#EAB839`)**. Semantic accents ONLY: coral `#F05D5E` for losses/risk, ice-blue `#56B4E9` for secondary comparisons. Never rainbow palettes.
-  2. **30% Less Text, 2× Bigger Hero Stat:** Every graphic must land its core surprise in **1.5 seconds on a phone screen** without pinching or zooming. Cut filler labels aggressively.
-  3. **Direct Inline Data Labeling:** Put exact numbers and short names directly beside bars, lines, or points — eliminate clunky detached legends.
-  4. **Permanent Alpha Hub Signature Seal:** Every single card carries the same recognizable frame — thin **top champagne-gold accent bar**, subtle uppercase eyebrow + date pill, and quiet **bottom-right gold `@alphahubdesk` seal** so viewers recognize the brand before reading the handle.
-  5. **Luxury Breathing Room & Hairline Depth:** Generous outer padding, soft rounded surfaces (`14–20px`), `1px` translucent borders (`rgba(255,255,255,0.08)`), subtle inner glow — editorial calm, zero clutter.
+- **Rendering Engine (Mandatory):** **Headless Chromium HTML/CSS/SVG at 2× Retina (`deviceScaleFactor: 2`)** — crisp vector-sharp typography, subtle radial ambient obsidian lighting, hairline glass borders, zero text overlaps. *(Raw ImageMagick `Liberation Sans` text layouts are retired.)*
+- **Locked Option B 3-Font Pairing (Modern Stripe/Linear Fintech Standard):**
+  1. **Display Headlines & Hero Metrics:** **`Space Grotesk`** *(weights `500/600/700`, tight tracking `-0.035em`)*
+  2. **UI Labels / Subtitles / Body:** **`Inter`** *(weights `400/500/600/700`)*
+  3. **Tickers / Data Tables / Sources / Dates:** **`JetBrains Mono`** *(with `font-variant-numeric: tabular-nums`)*
+- **The 5 Unbreakable Alpha Hub Brand Rules (ALL Platforms):**
+  1. **`60-30-10` Color Law:** `60%` deep velvet obsidian (`#07090E`) · `30%` warm ivory (`#F7F4EC` / slate `#8E9AAF`) · `10%` **champagne gold (`#EAB839`)**. Semantic accents ONLY: coral `#F05D5E` for losses/risk, ice-blue `#56B4E9` for secondary comparisons. Never rainbow palettes.
+  2. **30% Less Text, 2× Bigger Hero Stat:** Readable in **1.5 seconds on a phone** without pinching or zooming.
+  3. **Direct Inline Data Labeling:** Numbers and names sit directly on bars/lines — zero detached legends.
+  4. **Permanent Alpha Hub Signature Seal:** Thin top champagne-gold bar, eyebrow + date pill, and bottom-right **`[A] @alphahubdesk`** seal on every graphic.
+  5. **Luxury Breathing Room & Hairline Depth:** Rounded `14–22px` cards, `1px solid rgba(255,255,255,0.08)` borders, generous outer padding.
 
+- **Exact LOCKED Telegram HTML Text Template (`v3.3` · NEVER CHANGE):**
+  - **BANNED:** Fake copy-paste Unicode "fancy fonts" (break search/SEO, render as `□□□` boxes, fail accessibility, look spammy).
+  - **Mandatory Exact Structure (keep hyphens/minus inside `<code>` so numbers never split lines; put date on clean line 2 so `2026` never orphans):**
+```html
+<b>ALPHA HUB</b>  ·  <i>Evening Brief</i>
+<i>{Month Day, Year} · {Desk Title}</i>
 
-- **Native Text Typography Law (NO Fake Unicode Fonts!):**
-  - **BANNED:** Copy-paste mathematical Unicode "fancy fonts" (e.g., `𝐀𝐥𝐩𝐡𝐚`) — they break search/SEO, render as blank `□□□` boxes on older phones, fail screen readers, and look like spam bots.
-  - **Telegram World-Class HTML Template (Locked):** Always use native **Header (`<b>` + `<i>`)** → **Key Takeaway inside `<blockquote>`** → **3–4 crisp `▸` lines with `<code>` monospace numbers** → **Sources tucked cleanly inside `<blockquote expandable>`** → **1-line CTA + sleek `inline_keyboard` buttons** (zero raw URLs).
-  - **Cross-Platform Rule:** Plain standard ASCII/UTF-8 text + clean whitespace + short punchy lines everywhere (Bluesky, Lens, Dev.to, YouTube descriptions).
+<blockquote><b>{Hero Stat}</b> {1-sentence contrarian takeaway with key metric in bold.}</blockquote>
+
+▸ <b>{Label 1}</b>  <code>{Metric}</code> · <code>{Delta}</code>
+▸ <b>{Label 2}</b>  <code>{Metric}</code> {short context}
+▸ <b>{Label 3}</b>  {short context} <code>{Metric A}</code> vs <code>{Metric B}</code>
+▸ <b>{Label 4}</b>  <code>{Metric}</code> {short context}
+
+<blockquote expandable><i>Data &amp; Verification</i>
+{Sources, live timestamp, and extra context tucked cleanly here.}</blockquote>
+
+<i>Tap below for the 40s breakdown or zero-key script.</i>
+```
+  - Always attach sleek `inline_keyboard` buttons (zero raw URLs in caption!).
+
+- **Cross-Platform Consistency (ALL Loops):**
+  - **Lens (`×5`):** `1200×900` @ 2× Retina (`2400×1800`) **Option B** card + native `ImageMetadata 3.0.0` + clean scannable bullets (no Unicode fancy fonts).
+  - **Bluesky:** **Option B** chart blob (no link in hook) + 3 real replies/day.
+  - **Dev.to:** `1000×420` @ 2× Retina **Option B** cover + clean Python tutorial.
+  - **YouTube Shorts:** `1080×1920` frames + `1280×720` thumbnail (`405×720` center safe zone) built in **Option B**.
 
 ## 4. Pre-Flight Hard Gate Checklist (ALL 8 Must Pass)
 
