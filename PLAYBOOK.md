@@ -1,4 +1,4 @@
-# Alpha Hub — Final Master Operating Playbook (`v3.1` · 4-BLOCK HUMAN-FIRST · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v3.2` · 4-BLOCK HUMAN-FIRST · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
@@ -79,6 +79,21 @@
 - Zero copy-paste across accounts, zero unsolicited `@tags`, minimum 3-hour gap between posts, bio-locked scope, and `2+` real peer comments/account/week.
 
 ---
+
+
+### 3B. Cinematic Editorial Brand Design System (`v3.2` — LOCKED)
+> **Why `v3.2` replaces raw ImageMagick text layouts:** Every visual card (Telegram, Lens ×5, Dev.to cover, Bluesky chart, YouTube Short frames & mobile thumbnails) is rendered through **Headless Chromium HTML/CSS/SVG at 2× Retina (`deviceScaleFactor: 2`)** — zero manual coordinate collisions, velvety obsidian lighting, hairline glass borders, smooth SVG curves, and unmistakable magazine-grade brand polish.
+
+- **Locked 3-Font Cinematic Hierarchy (100% Free & Open-Source):**
+  1. **Headlines / Editorial Authority:** **`Instrument Serif`** *(alt: `Newsreader` · offline fallback: `Noto Serif Display`)* — tight editorial tracking (`-0.02em`), high-contrast serif prestige (*Financial Times / Economist* feel).
+  2. **UI / Short Labels / Body:** **`Inter`** *(alt: `Plus Jakarta Sans` · offline fallback: `Noto Sans Display`)* — ultra-clean mobile legibility (*Stripe / Linear* feel).
+  3. **Numbers / Tickers / Sources / Metrics:** **`JetBrains Mono`** with **`font-variant-numeric: tabular-nums`** — razor-straight aligned financial columns.
+- **The 5 Unbreakable Alpha Hub Brand Rules:**
+  1. **`60-30-10` Color Law:** `60%` deep velvet obsidian (`#07090E` with subtle radial ambient depth) · `30%` warm ivory (`#F7F4EC` / muted slate `#8E9AAF`) · `10%` **champagne gold (`#EAB839`)**. Semantic accents ONLY: coral `#F05D5E` for losses/risk, ice-blue `#56B4E9` for secondary comparisons. Never rainbow palettes.
+  2. **30% Less Text, 2× Bigger Hero Stat:** Every graphic must land its core surprise in **1.5 seconds on a phone screen** without pinching or zooming. Cut filler labels aggressively.
+  3. **Direct Inline Data Labeling:** Put exact numbers and short names directly beside bars, lines, or points — eliminate clunky detached legends.
+  4. **Permanent Alpha Hub Signature Seal:** Every single card carries the same recognizable frame — thin **top champagne-gold accent bar**, subtle uppercase eyebrow + date pill, and quiet **bottom-right gold `@alphahubdesk` seal** so viewers recognize the brand before reading the handle.
+  5. **Luxury Breathing Room & Hairline Depth:** Generous outer padding, soft rounded surfaces (`14–20px`), `1px` translucent borders (`rgba(255,255,255,0.08)`), subtle inner glow — editorial calm, zero clutter.
 
 ## 4. Pre-Flight Hard Gate Checklist (ALL 8 Must Pass)
 
