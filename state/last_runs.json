@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-30T09:41:25Z",
+  "last_updated_utc": "2026-12-30T13:21:10Z",
   "today_aft_date": "2026-12-30",
   "completed_slots": {
     "youtube": {
       "date_aft": "2026-12-30",
       "utc": "2026-12-30T09:40:13Z",
       "url": "https://youtube.com/shorts/jIbJoDFxIdA",
-      "status": "scheduled_processed",
+      "status": "public_verified_oembed_200",
       "publish_at_utc": "2026-12-30T13:00:00Z",
       "playlist_id": "PLSB9m_gK2ul4",
       "embeddable": true,
       "public_stats_viewable": true
     },
     "devto": {
-      "date_aft": "2026-12-29",
-      "utc": "2026-12-29T14:06:34Z",
-      "url": "https://dev.to/alphahubdesk/track-us-debt-vs-global-exports-in-45-lines-of-python-zero-api-keys-39gl"
+      "date_aft": "2026-12-30",
+      "utc": "2026-12-30T13:20:45Z",
+      "url": "https://dev.to/alphahubdesk/track-public-companies-bitcoin-losses-vs-perp-futures-in-48-lines-of-python-zero-api-keys-5e61"
     },
     "telegram": {
-      "date_aft": "2026-12-29",
-      "utc": "2026-12-29T14:06:34Z",
-      "url": "https://t.me/alphahubdesk/26"
+      "date_aft": "2026-12-30",
+      "utc": "2026-12-30T13:21:00Z",
+      "url": "https://t.me/alphahubdesk/28"
     },
     "bluesky": {
       "date_aft": "2026-12-29",
@@ -39,9 +39,9 @@
       "url": "https://hey.xyz/posts/3zj7q7kdthbpm66pjv9"
     },
     "lens_ai_agents": {
-      "date_aft": "2026-12-29",
-      "utc": "2026-12-29T05:33:57Z",
-      "url": "https://hey.xyz/posts/3qxvdgzs1k03as5jtyz"
+      "date_aft": "2026-12-30",
+      "utc": "2026-12-30T13:21:10Z",
+      "url": "https://hey.xyz/posts/3aq03h4zf0pr7t22z6g"
     },
     "lens_nexusprime": {
       "date_aft": "2026-12-30",
@@ -54,6 +54,6 @@
       "url": "https://hey.xyz/posts/1wtfb4x2ep6knm81m7q"
     }
   },
-  "last_any_lens_post_utc": "2026-12-30T09:41:25Z",
-  "notes": "Fixed Short #004 (Qmpg_icPPmY): embeddable=true, publicStatsViewable=true, oEmbed=200, 1st comment UgwmCzg5sNtoFP0YSHN4AaABAg. Short #005 (jIbJoDFxIdA) scheduled 17:30 AFT (13:00Z) in PLSB9m_gK2ul4 (all 5 playlists populated). Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio. Next Lens unlocks 17:12 AFT (12:42Z) -> @ai_agents. Evening Block 3 (15:30-19:30 AFT): Dev.to Wed tutorial + Telegram + #005 1st comment after 17:30 AFT."
+  "last_any_lens_post_utc": "2026-12-30T13:21:10Z",
+  "notes": "Short #005 (jIbJoDFxIdA) auto-published public at 17:30 AFT (oEmbed 200); YT Data API hit quotaExceeded at 17:49 AFT so post 1st comment on jIbJoDFxIdA tomorrow after 12:30 AFT reset (linking Dev.to 5415365). Old failed YT upload KqCFGeLPXuo can be deleted manually in Studio. Night Block 4 (19:30-23:30 AFT): Bluesky (1 post + 3 replies). Next Lens unlocks 20:51 AFT (16:21Z) -> @alphaairdrops."
 }
