@@ -69,6 +69,12 @@
 - Clean mobile whitespace, short lines, **ZERO raw URLs in caption**, sleek **`inline_keyboard` buttons** only.
 - Unpin older dispatch pin so **ONLY the latest brief stays pinned**.
 
+
+### Telegram Glass Inline Button Standard (Permanently Locked `2026-12-31`)
+- **Flush-Width With Cover:** Always attach a **`1200×900` (4:3)** Option B photo so the message bubble fills full mobile width and every button row sits **100% flush** with the cover edges (zero horizontal overhang).
+- **Zero-Clipping Grid:** Use **`1 + 2 + 1`** or **`1 + 2`** (never 3 buttons in one row). Keep half-row button labels **≤ 12 characters** (e.g. `Python Guide`, `GitHub Code`) so text never collides with the top-right `↗` link icon.
+- **Glass Harmony:** Keep Telegram's default translucent glass style (harmonizes with obsidian/gold channel aesthetic); use Telegram Bot API `style` (`primary`/`success`/`danger`) only if explicitly requested.
+
 ### Bluesky (`@alphahubdesk.bsky.social`)
 - Post 1 (Hook): Pure insight/question, **no raw URLs**, natural niche keywords for Custom Feeds.
 - Post 2: Supporting proof + rich link card (Dev.to tutorial or YouTube Short).
