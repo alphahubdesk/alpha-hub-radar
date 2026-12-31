@@ -1,6 +1,6 @@
 {
   "source": "Alpha Hub Automated Radar",
-  "timestamp_utc": "2026-12-31T14:48:19Z",
+  "timestamp_utc": "2026-12-31T22:01:45Z",
   "defillama_fees": {
     "hyperliquid_spot_orderbook": {
       "name": "Hyperliquid Spot Orderbook",
@@ -28,11 +28,11 @@
     },
     "aster_perps": {
       "name": "Aster Perps",
-      "fees_24h": 172262.0,
+      "fees_24h": 187820.0,
       "fees_7d": 966254.0,
       "fees_30d": 5382494.0,
-      "change_1d_pct": 25.32,
-      "change_7d_pct": -14.72
+      "change_1d_pct": 36.64,
+      "change_7d_pct": -7.01
     },
     "lighter_perps": {
       "name": "Lighter Perps",
@@ -60,41 +60,41 @@
     }
   },
   "chain_tvl_usd_b": {
-    "Arbitrum": 1.116,
-    "BSC": 3.637,
-    "Base": 4.301,
-    "Hyperliquid L1": 2.364,
-    "Ethereum": 34.184,
-    "Solana": 3.971
+    "Arbitrum": 1.099,
+    "BSC": 3.561,
+    "Base": 4.204,
+    "Hyperliquid L1": 2.367,
+    "Ethereum": 33.308,
+    "Solana": 4.076
   },
   "hyperliquid_perps": {
     "BTC": {
-      "mark": 50883.0,
+      "mark": 49448.0,
       "funding_apr_pct": 10.95,
-      "oi_usd_m": 2790.35,
-      "vol_24h_usd_m": 3926.96,
-      "oi_to_vol": 0.71
+      "oi_usd_m": 2921.96,
+      "vol_24h_usd_m": 4534.09,
+      "oi_to_vol": 0.64
     },
     "ETH": {
-      "mark": 1638.3,
-      "funding_apr_pct": 10.95,
-      "oi_usd_m": 1087.27,
-      "vol_24h_usd_m": 894.18,
-      "oi_to_vol": 1.22
+      "mark": 1597.7,
+      "funding_apr_pct": 7.43,
+      "oi_usd_m": 1008.09,
+      "vol_24h_usd_m": 872.28,
+      "oi_to_vol": 1.16
     },
     "SOL": {
-      "mark": 61.977,
-      "funding_apr_pct": 10.95,
-      "oi_usd_m": 301.61,
-      "vol_24h_usd_m": 182.99,
-      "oi_to_vol": 1.65
+      "mark": 59.966,
+      "funding_apr_pct": 8.4,
+      "oi_usd_m": 294.51,
+      "vol_24h_usd_m": 185.83,
+      "oi_to_vol": 1.58
     },
     "HYPE": {
-      "mark": 70.674,
-      "funding_apr_pct": 10.95,
-      "oi_usd_m": 1269.98,
-      "vol_24h_usd_m": 311.29,
-      "oi_to_vol": 4.08
+      "mark": 70.561,
+      "funding_apr_pct": -25.94,
+      "oi_usd_m": 1262.41,
+      "vol_24h_usd_m": 363.89,
+      "oi_to_vol": 3.47
     }
   },
   "disclaimer": "Data only, not financial advice."
