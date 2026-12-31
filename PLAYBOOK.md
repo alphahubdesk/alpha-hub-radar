@@ -67,7 +67,7 @@
 ### Telegram (`@alphahubdesk`)
 - Obsidian/gold chart card with subtle `@alphahubdesk` watermark (for **forward chains**).
 - Clean mobile whitespace, short lines, **ZERO raw URLs in caption**, sleek **`inline_keyboard` buttons** only.
-- Unpin older dispatch pin so **ONLY the latest brief stays pinned**.
+- **NEVER auto-pin posts** (`2026-12-31` operator rule): do NOT call `pinChatMessage` automatically; leave channel posts unpinned so the pinned banner never covers the top of posters on mobile. Only pin when the operator explicitly asks.
 
 
 ### Telegram Glass Inline Button Standard (Permanently Locked `2026-12-31`)
@@ -143,7 +143,7 @@
 3. [ ] YouTube hook/title is **plain everyday curiosity** (zero insider jargon, no logo intro).
 4. [ ] Every number & timestamp pulled **live from public APIs** (zero fabricated stats).
 5. [ ] All graphics **visually inspected** (`0` overlaps; Shorts poster inside `405×720` center).
-6. [ ] Telegram caption has **zero raw URLs** + sleek `inline_keyboard` buttons + only latest pin active.
+6. [ ] Telegram caption has **zero raw URLs** + sleek `inline_keyboard` buttons + **NOT auto-pinned**.
 7. [ ] Bluesky/Lens plan includes **real human replies** (never broadcast-only).
 8. [ ] YouTube video confirmed `processed`, `sardefault.jpg` verified visually, `oEmbed: 200`, `embeddable: true`, `publicStatsViewable: true`, `selfDeclaredMadeForKids: false`, playlist attached.
 
