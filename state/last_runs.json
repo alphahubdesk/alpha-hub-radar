@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2027-01-01T09:10:00Z",
+  "last_updated_utc": "2027-01-01T09:50:00Z",
   "today_aft_date": "2027-01-01",
   "completed_slots": {
     "youtube": {
@@ -140,8 +140,9 @@
     }
   },
   "last_any_lens_post_utc": "2027-01-01T05:40:08Z",
-  "notes": "User ordered ALL 4 scheduled Shorts (#007-#010) published LIVE today (Jan 1, 2027) and set new target: 4 YouTube Shorts/day. All 4 switched to public, embeddable=true, publicStatsViewable=true, oEmbed=200, and 1st engagement comments posted live. YT quota check: 4 full Shorts/day \u2248 7,200/10,000 units/day (fits cleanly inside default daily quota when avoiding duplicate retries). Next fresh batch of 4 Shorts (#011-#014) can be produced after next quota window (Jan 2 12:30 PM AFT / 08:00 UTC).",
+  "notes": "v3.4 permanently locked by operator on 2027-01-01: 2 fixed daily sessions only (Session 1 16:30-17:30 AFT: Telegram 1 + YT Short 1 scheduled 00:30 AFT/20:00Z + Dev.to Tue/Wed/Thu + 1 Lens + comment; Session 2 20:00-21:00 AFT: Bluesky 1 + self-reply + 2-3 peer replies + 1 Lens + comment + 1x daily comment sweep). Weekly analytics review only (no daily dashboard stress); formal review at Day 90. Option B poster + verbatim Telegram HTML template remain permanently locked.",
   "design_standard": "PLAYBOOK v3.3 LOCKED FOREVER \u00b7 Option B (Space Grotesk + Inter + JetBrains Mono, Chromium 2x Retina) + Verbatim Telegram HTML Blockquote/Mono Template",
   "scheduled_youtube_queue": [],
-  "youtube_daily_target": 4
+  "youtube_daily_target": 4,
+  "schedule_standard": "PLAYBOOK v3.4 LOCKED \u00b7 2 Sessions/Day (16:30-17:30 AFT & 20:00-21:00 AFT) \u00b7 1 post/channel/day \u00b7 2 rotating Lens/day (>=3h gap) \u00b7 Dev.to Tue/Wed/Thu \u00b7 90-day calm experiment"
 }
