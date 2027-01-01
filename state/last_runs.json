@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2027-01-01T08:37:00Z",
+  "last_updated_utc": "2027-01-01T09:10:00Z",
   "today_aft_date": "2027-01-01",
   "completed_slots": {
     "youtube": {
@@ -101,47 +101,47 @@
       "utc": "2027-01-01T08:37:00Z",
       "count": 4,
       "design": "v3.3_option_b_4scene_charon_tts"
+    },
+    "youtube_batch_jan01_live": {
+      "date_aft": "2027-01-01",
+      "utc": "2027-01-01T09:09:50Z",
+      "count": 4,
+      "status": "all_4_public_oembed_200_commented",
+      "videos": [
+        {
+          "short": "#007",
+          "id": "D2CeY3KomoE",
+          "url": "https://youtube.com/shorts/D2CeY3KomoE",
+          "first_comment_id": "UgygVtYQs8i-I4xkCPN4AaABAg",
+          "oembed": 200
+        },
+        {
+          "short": "#008",
+          "id": "O142-ifTMJY",
+          "url": "https://youtube.com/shorts/O142-ifTMJY",
+          "first_comment_id": "UgxH08ybsfuwsFB54P94AaABAg",
+          "oembed": 200
+        },
+        {
+          "short": "#009",
+          "id": "ZfK6yMBTnhw",
+          "url": "https://youtube.com/shorts/ZfK6yMBTnhw",
+          "first_comment_id": "UgwchDxxMGg9a7DcMSF4AaABAg",
+          "oembed": 200
+        },
+        {
+          "short": "#010",
+          "id": "IC72bnZDYt8",
+          "url": "https://youtube.com/shorts/IC72bnZDYt8",
+          "first_comment_id": "Ugw6uN3JWYB-jsQyCEx4AaABAg",
+          "oembed": 200
+        }
+      ]
     }
   },
   "last_any_lens_post_utc": "2027-01-01T05:40:08Z",
-  "notes": "Jan 1 batch completed: 4 Option B 4-scene Shorts (#007-#010) rendered with Charon TTS, custom thumbnails, embeddable=true, publicStatsViewable=true, assigned across 4 distinct playlists, and scheduled 1/day at 17:30 AFT (13:00 UTC) Jan 1-4. #005 & #006 already public with 1st comments live (c=1). 1st comments for #007-#010 can be added gently after each video goes public.",
+  "notes": "User ordered ALL 4 scheduled Shorts (#007-#010) published LIVE today (Jan 1, 2027) and set new target: 4 YouTube Shorts/day. All 4 switched to public, embeddable=true, publicStatsViewable=true, oEmbed=200, and 1st engagement comments posted live. YT quota check: 4 full Shorts/day \u2248 7,200/10,000 units/day (fits cleanly inside default daily quota when avoiding duplicate retries). Next fresh batch of 4 Shorts (#011-#014) can be produced after next quota window (Jan 2 12:30 PM AFT / 08:00 UTC).",
   "design_standard": "PLAYBOOK v3.3 LOCKED FOREVER \u00b7 Option B (Space Grotesk + Inter + JetBrains Mono, Chromium 2x Retina) + Verbatim Telegram HTML Blockquote/Mono Template",
-  "scheduled_youtube_queue": [
-    {
-      "short": "#007",
-      "id": "D2CeY3KomoE",
-      "url": "https://youtube.com/shorts/D2CeY3KomoE",
-      "publish_at_utc": "2027-01-01T13:00:00Z",
-      "publish_at_aft": "2027-01-01 17:30 AFT",
-      "playlist_id": "PLSB9m_gK2ul4",
-      "title": "One Market Took $112M in Fees \u2014 And Kept $0 #Shorts"
-    },
-    {
-      "short": "#008",
-      "id": "O142-ifTMJY",
-      "url": "https://youtube.com/shorts/O142-ifTMJY",
-      "publish_at_utc": "2027-01-02T13:00:00Z",
-      "publish_at_aft": "2027-01-02 17:30 AFT",
-      "playlist_id": "PLLs4HYPoHEZM",
-      "title": "$455.6M Lost in 90 Days \u2014 Not to Smart Contract Bugs #Shorts"
-    },
-    {
-      "short": "#009",
-      "id": "ZfK6yMBTnhw",
-      "url": "https://youtube.com/shorts/ZfK6yMBTnhw",
-      "publish_at_utc": "2027-01-03T13:00:00Z",
-      "publish_at_aft": "2027-01-03 17:30 AFT",
-      "playlist_id": "PLadGIrXIz8Lo",
-      "title": "Traders Pay -25% APR on HYPE While BTC Pays +11% #Shorts"
-    },
-    {
-      "short": "#010",
-      "id": "IC72bnZDYt8",
-      "url": "https://youtube.com/shorts/IC72bnZDYt8",
-      "publish_at_utc": "2027-01-04T13:00:00Z",
-      "publish_at_aft": "2027-01-04 17:30 AFT",
-      "playlist_id": "PLJzqKEq7O1ug",
-      "title": "Fed Emergency Cash Buffer Collapsed to $0.85B #Shorts"
-    }
-  ]
+  "scheduled_youtube_queue": [],
+  "youtube_daily_target": 4
 }
