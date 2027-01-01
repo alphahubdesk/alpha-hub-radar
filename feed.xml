@@ -6,6 +6,13 @@
     <description>Twice-daily open JSON snapshots of DeFiLlama fees, chain TVL &amp; Hyperliquid funding/OI ratios.</description>
     <language>en</language>
     <item>
+      <title>Alpha Hub Auto Radar — 2027-01-01T22:23:14Z</title>
+      <link>https://github.com/alphahubdesk/alpha-hub-radar/blob/main/snapshots/2027-01-01-22.json</link>
+      <guid isPermaLink="true">https://github.com/alphahubdesk/alpha-hub-radar/blob/main/snapshots/2027-01-01-22.json</guid>
+      <pubDate>Fri, 01 Jan 2027 22:23:14 +0000</pubDate>
+      <description>BTC -0.63% APR (OI/Vol 1.04x) | ETH -0.46% APR (OI/Vol 2.05x) | SOL -18.00% APR (OI/Vol 3.04x) | HYPE -50.23% APR (OI/Vol 5.42x)</description>
+    </item>
+    <item>
       <title>Alpha Hub Auto Radar — 2027-01-01T15:14:16Z</title>
       <link>https://github.com/alphahubdesk/alpha-hub-radar/blob/main/snapshots/2027-01-01-15.json</link>
       <guid isPermaLink="true">https://github.com/alphahubdesk/alpha-hub-radar/blob/main/snapshots/2027-01-01-15.json</guid>

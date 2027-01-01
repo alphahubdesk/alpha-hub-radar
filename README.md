@@ -32,23 +32,23 @@ Field notes on emerging markets — **Perp DEXs**, **tokenized RWAs**, **macro l
 ---
 
 <!-- LIVE:START -->
-**Auto-updated:** `2027-01-01 15:14 UTC` via GitHub Actions · [Raw JSON](snapshots/latest.json) · [RSS Feed](feed.xml)
+**Auto-updated:** `2027-01-01 22:23 UTC` via GitHub Actions · [Raw JSON](snapshots/latest.json) · [RSS Feed](feed.xml)
 
-**Chain TVL:** Ethereum `$33.64B` · Base `$4.243B` · Solana `$4.130B` (Base leads Solana by `+113M`) · HL L1 `$2.40B`
+**Chain TVL:** Ethereum `$33.47B` · Base `$4.193B` · Solana `$4.127B` (Base leads Solana by `+66M`) · HL L1 `$2.40B`
 
 | Perp | Mark | Funding APR | OI | 24h Vol | OI/Vol |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| **HYPE** | `$72.17` | `-7.05%` | `$1,295.4M` | `$226.6M` | **`5.72x`** |
-| **SOL** | `$60.57` | `+2.72%` | `$299.4M` | `$104.9M` | **`2.85x`** |
-| **ETH** | `$1,614.50` | `+0.70%` | `$1,027.5M` | `$531.6M` | **`1.93x`** |
-| **BTC** | `$49,047.00` | `+4.75%` | `$2,699.5M` | `$2,637.0M` | **`1.02x`** |
+| **HYPE** | `$71.29` | `-50.23%` | `$1,264.9M` | `$233.5M` | **`5.42x`** |
+| **SOL** | `$59.51` | `-18.00%` | `$296.2M` | `$97.5M` | **`3.04x`** |
+| **ETH** | `$1,576.30` | `-0.46%` | `$982.5M` | `$478.4M` | **`2.05x`** |
+| **BTC** | `$47,912.00` | `-0.63%` | `$2,568.4M` | `$2,470.3M` | **`1.04x`** |
 
 | Protocol | 7d Fee Chg | 24h Fees | 30d Fees |
 | :--- | ---: | ---: | ---: |
 | **Hyperliquid Spot Orderbook** | `+6.8%` | `$100,083` | `$2,854,928` |
 | **Hyperliquid Outcomes** | `-7.5%` | `$7,773` | `$208,924` |
 | **Hyperliquid Perps** | `+20.5%` | `$3,609,890` | `$106,528,130` |
-| **Aster Perps** | `-28.7%` | `$127,167` | `$5,398,278` |
+| **Aster Perps** | `-40.5%` | `$106,177` | `$5,398,278` |
 | **Lighter Perps** | `-5.5%` | `$147,389` | `$5,393,460` |
 | **edgeX V2** | `-11.6%` | `$59,545` | `$2,818,420` |
 | **Ondo Global Markets** | `-32.0%` | `$3,807` | `$105,637` |
