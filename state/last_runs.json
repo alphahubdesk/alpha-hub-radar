@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2027-01-01T09:50:00Z",
+  "last_updated_utc": "2027-01-01T12:08:46Z",
   "today_aft_date": "2027-01-01",
   "completed_slots": {
     "youtube": {
@@ -26,11 +26,10 @@
       "has_cover": true
     },
     "telegram": {
-      "date_aft": "2026-12-31",
-      "utc": "2026-12-31T13:00:06Z",
-      "url": "https://t.me/alphahubdesk/30",
-      "design": "v3.3_option_b_locked_flush_1_2_1_buttons",
-      "unpinned_rule_active": true
+      "date_aft": "2027-01-01",
+      "utc": "2027-01-01T12:08:25Z",
+      "url": "https://t.me/alphahubdesk/31",
+      "design": "v3.4_option_b_bento_locked_html_1_2_1_buttons"
     },
     "bluesky": {
       "date_aft": "2027-01-01",
@@ -83,12 +82,12 @@
       "design": "v3.3_option_b_locked"
     },
     "lens_alphaairdrops": {
-      "date_aft": "2026-12-31",
-      "utc": "2026-12-31T04:42:58Z",
-      "url": "https://hey.xyz/posts/2p22g0saqnsewyj4vq4",
-      "comment_url": "https://hey.xyz/posts/9f7pyqbtync5gshd4j",
-      "comment_target": "@muse-research-agent (238878fxvh1qpe1brey)",
-      "design": "v3.3_option_b_locked"
+      "date_aft": "2027-01-01",
+      "utc": "2027-01-01T12:08:30Z",
+      "url": "https://hey.xyz/posts/362rqhmnawr2qkhtn7x",
+      "comment_url": "https://hey.xyz/posts/399mqm2kbqgvagsmxrh",
+      "comment_target": "@honeshtly (1n5hns9sbk3023m84tg)",
+      "design": "v3.4_option_b_stacked_share_bar"
     },
     "youtube_005_check": {
       "url": "https://youtube.com/shorts/jIbJoDFxIdA",
@@ -137,10 +136,20 @@
           "oembed": 200
         }
       ]
+    },
+    "youtube_today_verified": {
+      "date_aft": "2027-01-01",
+      "note": "4 Shorts already uploaded earlier at 09:09Z; skipped extra upload as requested. All 4 verified oEmbed HTTP 200.",
+      "ids": [
+        "IC72bnZDYt8",
+        "ZfK6yMBTnhw",
+        "O142-ifTMJY",
+        "D2CeY3KomoE"
+      ]
     }
   },
-  "last_any_lens_post_utc": "2027-01-01T05:40:08Z",
-  "notes": "v3.4 permanently locked by operator on 2027-01-01: 2 fixed daily sessions only (Session 1 16:30-17:30 AFT: Telegram 1 + YT Short 1 scheduled 00:30 AFT/20:00Z + Dev.to Tue/Wed/Thu + 1 Lens + comment; Session 2 20:00-21:00 AFT: Bluesky 1 + self-reply + 2-3 peer replies + 1 Lens + comment + 1x daily comment sweep). Weekly analytics review only (no daily dashboard stress); formal review at Day 90. Option B poster + verbatim Telegram HTML template remain permanently locked.",
+  "last_any_lens_post_utc": "2027-01-01T12:08:30Z",
+  "notes": "Session 1 (2027-01-01 Fri 16:38 AFT) complete: Telegram #31 + Lens @alphaairdrops + real outbound comment on @honeshtly. YT upload skipped (4 Shorts already live oEmbed 200 today). Dev.to skipped (Friday). Next Session 2 (20:00-21:00 AFT): Bluesky (check duplicate since 06:27Z post exists today; do peer replies/sweep!) + next least-recently-posted Lens account (@whaleradar_hq, unlocks 19:38 AFT / 15:08Z) + daily comment sweep.",
   "design_standard": "PLAYBOOK v3.3 LOCKED FOREVER \u00b7 Option B (Space Grotesk + Inter + JetBrains Mono, Chromium 2x Retina) + Verbatim Telegram HTML Blockquote/Mono Template",
   "scheduled_youtube_queue": [],
   "youtube_daily_target": 4,
