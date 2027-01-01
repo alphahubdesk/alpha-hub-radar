@@ -1,37 +1,39 @@
-# Alpha Hub — Final Master Operating Playbook (`v3.3` · 4-BLOCK HUMAN-FIRST · LOCKED)
+# Alpha Hub — Final Master Operating Playbook (`v3.4` · 2-SESSION SUSTAINABLE · LOCKED)
 
 > **PERMANENT CONSTITUTION — READ FIRST BEFORE EVERY RUN.**
 > This file is the single source of truth for **all 10 Alpha Hub accounts**.
 > Never skip the Pre-Flight Gates. Never change cadence or drift back to spam without updating this file.
 > If any request harms reach, triggers spam filters, or violates quality, **push back honestly with data.**
 
-**Version:** `v3.1 (4-BLOCK HUMAN-FIRST · FINAL)` · **Locked:** `2026-12-28 UTC`  
+**Version:** `v3.4 (2-SESSION SUSTAINABLE · OPTION B + TELEGRAM TEMPLATE LOCKED)` · **Locked:** `2027-01-01 UTC`  
 **Brand:** `Alpha Hub` · **Handle:** `alphahubdesk` · **Hub:** `https://alphahubdesk.github.io`  
 **Budget:** `$0` · **Timezone Anchor:** Afghanistan Time (`AFT = UTC+4:30`; US Winter `PST = UTC-8 / EST = UTC-5`). *Shift all AFT slots ~1 hour earlier during US Daylight Saving Time (Mar–Nov).*
 
 ---
 
-## 1. Exact 4-Block Human-First Daily Schedule (`±2 HOUR` Window · All 5 Lens Rotating)
+## 1. Exact 2-Session Sustainable Daily Schedule (`LOCKED 2027-01-01` · Anti-Burnout)
 
-> **Why `v3.0` is flexible:** 2025–2026 platform data proves **consistency and content quality crush exact-minute timing**. Missing a day over a strict alarm hurts 10× more than posting 1–2 hours early or late. Every slot below accepts **`-2 hours` to `+2 hours` (`±2h`)** around its target time. Only **3 hard safety laws** never bend: **(1) No duplicates**, **(2) `>= 180 min` gap between any two Lens posts**, and **(3) YouTube API only after `12:30 PM AFT` + Dev.to Tue/Wed/Thu code tutorials only.**
+> **Why `v3.4` locks 2 fixed sessions/day (`1` post/platform/day · `2` rotating Lens/day):**
+> Live audit on `2027-01-01` proved that high-volume blasting hurts both humans and reach: **591 Lens posts produced 62 followers (`1` follower per `9.5` posts; last `50` root posts got only `9` reactions and `1` comment)**, while real outbound comments (`@ai_agents` on Lens, `@lumoscore` on Bluesky) immediately produced real followers back. External 2025–2026 data also confirms up to **90% of engagement accumulates over 24–30 hours** (posting `2×/day` on Telegram causes mutes; `2×/day` on YouTube cannibalizes views).
+> **Only 3 hard safety laws never bend:** **(1) No duplicates**, **(2) `>= 180 min` gap between any two Lens posts**, and **(3) YouTube API only after `12:30 PM AFT` (`08:00 UTC`) + Dev.to Tue/Wed/Thu code tutorials only.** Every session accepts **`±2 hours` human flexibility** so missing a strict minute never breaks the routine.
 
-| Block | Target AFT (Winter) | Flexible Window (`±2h`) | Actions Included | Safety / Notes |
+| Session | Target AFT (Winter) | UTC Equivalent | Exact Platform Cadence (`1` Post/Channel/Day) | Safety / Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **1 · Morning** | **10:00 AM** | `08:00 AM – 12:00 PM` | **1 Lens post** *(least-recently-posted)* + **0-to-100 comment sweep** | Check all comments first; reply to genuine safe ones |
 | *(Reset)* | **12:30 PM** | `08:00 UTC` | *(YouTube API Quota Reset)* | Never call YouTube API before `12:30 PM AFT` |
-| **2 · Midday** | **01:30 PM** | `12:30 PM – 03:30 PM` *(YT clamped ≥12:30)* | **YouTube `@alphahubdesk` *(Upload & Schedule for 17:30)*** + **1 Lens post** *(least-recently-posted, `>= 3h` gap)* + **comment sweep** | Apply `405×720` `sardefault.jpg` **after** `processed` + add to playlist |
-| *(Auto)* | **05:30 PM** | `13:00 UTC` | *(YouTube Auto-Publishes Short Public)* | Zero penalty vs manual publish; flips live for US morning + EU afternoon |
-| **3 · Evening** | **05:30 PM** | `03:30 PM – 07:30 PM` | **YT 1st comment + `oEmbed 200`** *(if Short is public)* + **Telegram** *(1 brief/day)* + **Dev.to** *(Tue/Wed/Thu code tutorial ONLY)* + **1 Lens post** *(least-recently-posted, `>= 3h` gap)* + **comment sweep** | Clean mobile buttons on Telegram (zero raw URLs) |
-| **4 · Night** | **09:30 PM** | `07:30 PM – 11:30 PM` | **Bluesky** *(1 post + 3 real replies)* + **1 Lens post** *(least-recently-posted, `>= 3h` gap)* + **comment sweep** | Peak Bluesky tech/crypto hours; no link in hook |
+| **1 · Golden Afternoon** | **04:30 – 05:30 PM** | `12:00 – 13:00 UTC` | **Telegram** (`1` post, locked HTML template) · **YouTube Short** (`1` uploaded, scheduled **`00:30 AM AFT / 20:00 UTC`** US evening peak — or `public` immediately if late) · **Dev.to** (`1` code tutorial **Tue/Wed/Thu ONLY**; `0` other days) · **Lens** (`1` rotating account + `1` open-feed real comment) | Global EU afternoon + US East Coast morning overlap. Verify `oEmbed 200`, `embeddable: true`, `publicStatsViewable: true` & 1st comment on prior live Short |
+| **2 · Engagement Evening** | **08:00 – 09:00 PM** | `15:30 – 16:30 UTC` | **Bluesky** (`1` post, Option B chart, no link in hook + `1` self-reply archive link + `2–3` real zero-link peer replies) · **Lens** (`1` rotating account + `1` open-feed real comment, **`>= 3.5h`** after Session 1) · **1× Daily Comment Sweep** | Peak EU evening + US midday chronological Bluesky window. Only check comments once/day here |
+| *(Auto)* | **12:30 AM** | `20:00 UTC` | *(YouTube Auto-Publishes Scheduled Short Public)* | Zero late-night wakeups; lands in US prime evening |
 | **Auto (24/7)** | Auto | 24/7 | **GitHub `alpha-hub-radar`** | Live JSON snapshots + Actions updates + tutorial `/scripts` starter kit |
 
-### Fair 5-Account Lens Rotation Rule (`4/day = ALL 5 Accounts, 4 of Every 5 Days`)
+### Calm 2-Per-Day Lens Rotation Rule (`2/day` Total · Replaces Heavy `5/day`)
 - The 5 Lens accounts (`@whaleradar_hq`, `@nexusprime`, `@signalmatrix`, `@ai_agents`, `@alphaairdrops`) rotate **automatically by Least-Recently-Posted timestamp** in `state/last_runs.json` (cross-checked with live Lens GraphQL).
-- Each block runs **exactly 1 Lens post** (provided `>= 180 min` since `last_any_lens_post_utc`).
-- Over every 5 days, **every single one of the 5 accounts posts 4 times (`~5.6 posts/week` each) and rests 1 natural day** — zero missed accounts, zero midnight check-ins needed, and far more human-looking on-chain than blasting 5 accounts daily.
+- **Session 1 posts `1` account** and **Session 2 posts `1` account** (`>= 180 min` apart — naturally **`3.5h` apart**).
+- Every account publishes **`~2–3` high-signal Option B posts/week** (`14` total/week across all 5), **ALWAYS paired with `1` real open-feed comment (`rules.required == []`)** — cutting spam risk and doubling real conversation quality.
 - **Bio Lock (Never Mix Topics):** `@whaleradar_hq` = stablecoin/treasury supply audits · `@nexusprime` = NY Fed SOFR/Treasury/RWA macro · `@signalmatrix` = perp funding/OI/BTC mempool · `@ai_agents` = zero-key APIs/MCP/agent benchmarks · `@alphaairdrops` = real-fee venue audits/phishing warnings.
 
-*\*Lens Safety Rule: Daily posting across 5 on-chain accounts is ONLY allowed while ALL 3 anti-Sybil safeguards stay active: **(1) minimum 3-hour gap** between any two accounts, **(2) 100% distinct bio-aligned topic + custom graphic** per account, and **(3) at least 2 real human comments per account per week** on other Lens users' posts. If Day-30 review shows zero organic traction, automatically drop underperforming accounts to 2×/week.*
+### 90-Day Anti-Burnout Review Rule (`LOCKED 2027-01-01`)
+- **Do NOT judge the project or check dashboards multiple times a day.** Full growth review happens **once per week (`1×/week`)**, with formal stay/pivot evaluation at **Day 90** (not Day 7).
+- **Optional low-stress side track:** As bandwidth allows inside this lighter routine, test `1–2` high-value crypto research/tool bounties (`USDC`) using `Alpha Hub` as a live portfolio — never sacrificing sleep or consistency.
 
 ---
 
@@ -179,7 +181,7 @@
   - **Lens v3 (×5):** Every follow/unfollow is an **on-chain transaction** — churn loops permanently stain wallets as Sybil/bot clusters.
 
 ### B. Comment Reply SLA (Comments On OUR Posts)
-- **Active check-in windows (`10:30`, `16:30–18:30`, `22:30 AFT`):** Target **< 1–2 hours**; never leave a real human comment unanswered past **12–24 hours**.
+- **Active check-in window (`20:00–21:00 AFT` Session 2, once/day):** Never leave a real human comment unanswered past **24 hours** (no need to obsessively refresh dashboards all day).
 - **Quality standard:** Natural, warm, specific to the commenter's point, add **1 concrete number or helpful follow-up question**. **Zero copy-paste, zero unsolicited links.**
 
 ### C. Strategic Value-Commenting Under Respected / Big Accounts (Highest-ROI Organic Growth)
@@ -198,7 +200,7 @@
 
 ---
 
-## 8. Rare, Institutional-Grade Content Formula & 4-Block Live-Slot Gate (`v3.1`)
+## 8. Rare, Institutional-Grade Content Formula & 2-Session Live-Slot Gate (`v3.4`)
 
 ### A. Strict Live-Clock Execution Gate (`NO SLOT = NO POST`)
 1. Fetch **real live UTC time** (e.g., from HTTP `Date` header or system UTC clock) and convert to **Afghanistan Time (`AFT = UTC+4:30`)**.
@@ -206,9 +208,9 @@
 3. **Human-First Slot Matching Window (`±2 HOURS`, NO Robotic Rejections):** A scheduled slot is **DUE** if:
    - Current AFT time is within **`-120 min` to `+120 min`** (`±2 hours`) of that slot's target time, **AND**
    - That slot has **NOT** already executed on the same calendar date in `state/last_runs.json` (or live API).
-   - **Dev.to** is ONLY due on **Tuesday, Wednesday, or Thursday** (Block 3 Evening, `15:30–19:30 AFT`, or catch-up anytime `15:30–21:30 AFT`).
+   - **Dev.to** is ONLY due on **Tuesday, Wednesday, or Thursday** (Session 1 Golden Afternoon, `16:30–17:30 AFT`, flexible `±2h`).
    - **Lens** enforces the **hard `>= 180 min` (3-hour)** gap from the most recent post on *any* other Alpha Hub Lens account, and always selects the **least-recently-posted account** among all 5.
-   - **YouTube** is NEVER attempted before **`12:30 PM AFT` (`08:00 UTC`)**. Anytime **`12:30–17:25 AFT`**, upload & schedule for **`17:30 AFT` (`13:00 UTC`)** (`private` + `publishAt`); anytime **`17:30+ AFT`**, publish **`public`** directly (and run the 1st-comment + `oEmbed` check for any newly auto-published Short!).
+   - **YouTube** is NEVER attempted before **`12:30 PM AFT` (`08:00 UTC`)**. In Session 1 (**`16:30–17:30 AFT`**), upload & schedule for **`00:30 AM AFT` (`20:00 UTC`)** US evening peak (`private` + `publishAt`); if running late past `19:30 UTC`, publish **`public`** directly (and run the 1st-comment + `oEmbed` check for any newly auto-published Short!).
    - **Catch-Up Rule:** If **multiple non-Lens slots** are inside `±2h` (e.g., operator checks in at `17:30` when Dev.to `18:00` and Telegram `18:30` are both unposted), execute them cleanly together in one helpful run — **never punish a real human for being 1–2 hours early or late!**
 4. **If NO slot is currently eligible (either already posted today, outside ALL `±2h` windows, or waiting on Lens 3h gap / YouTube 12:30 PM reset):**
    - **STOP IMMEDIATELY — publish ZERO posts.**
