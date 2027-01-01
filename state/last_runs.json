@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2027-01-01T05:40:08Z",
+  "last_updated_utc": "2027-01-01T06:27:55Z",
   "today_aft_date": "2027-01-01",
   "completed_slots": {
     "youtube": {
@@ -33,17 +33,21 @@
       "unpinned_rule_active": true
     },
     "bluesky": {
-      "date_aft": "2026-12-31",
-      "utc": "2026-12-31T04:43:42Z",
-      "url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5wupk4xv22n",
-      "self_reply_url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5wupklcfi2c",
+      "date_aft": "2027-01-01",
+      "utc": "2027-01-01T06:27:55Z",
+      "url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5zkyngbjf2g",
+      "self_reply_url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5zkypzyn42o",
       "peer_replies": [
-        "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5wupkqz5e2c",
-        "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5wupkza6k2n",
-        "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5wuplbbzk2g"
+        "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5zkyqbqqn2f",
+        "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5zkyqjewc2o",
+        "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5zkyqryhk2d"
       ],
-      "design": "v3.3_option_b_locked",
-      "williamson_reply_url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n5xr2isopk2c"
+      "peer_handles": [
+        "analytickit.bsky.social",
+        "cryptodarklordgr.bsky.social",
+        "goflau.bsky.social"
+      ],
+      "design": "v3.3_option_b_two_tier_capital_map"
     },
     "lens_signalmatrix": {
       "date_aft": "2026-12-31",
@@ -94,6 +98,6 @@
     }
   },
   "last_any_lens_post_utc": "2027-01-01T05:40:08Z",
-  "notes": "Jan 01 10:10 AFT: Completed final remaining Thu Dec 31 slot \u2014 Lens @ai_agents Option B npm telemetry audit (2xr3peng8sq3srkqk6m) + outbound comment on @realsinatra (m0e4v55d6bpdbysyxf). ALL 5 Lens accounts + YouTube #005/#006 + Dev.to (290h) + Telegram #30 + Bluesky Option B & peer replies now complete for Dec 31! Next Lens unlocks +3h after 2027-01-01T05:40:08Z -> @alphaairdrops (least-recent Jan 01). Note: Friday Jan 01 is NOT a Dev.to tutorial day (Tue/Wed/Thu only).",
+  "notes": "Fri Jan 01, 2027 10:57 AFT: Published Bluesky Option B New Year Capital Map (stablecoins $279.8B = 4.6x DeFi TVL $60.9B, Tron 22.4x, Base 1.2x) + self-reply + 3 peer replies. Skipped spam bot reply @u10-auto.bsky.social on 3n5wupkza6k2n. Next gated windows today: YouTube API resets 12:30 PM AFT (08:00Z); next Lens unlocks 1:10 PM AFT (08:40Z) -> @alphaairdrops (least-recent); Telegram Evening Brief 15:30-19:30 AFT. Friday is NOT a Dev.to tutorial day (Tue/Wed/Thu only).",
   "design_standard": "PLAYBOOK v3.3 LOCKED FOREVER \u00b7 Option B (Space Grotesk + Inter + JetBrains Mono, Chromium 2x Retina) + Verbatim Telegram HTML Blockquote/Mono Template"
 }
