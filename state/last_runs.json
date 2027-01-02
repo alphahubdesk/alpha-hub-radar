@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2027-01-01T16:07:39Z",
-  "today_aft_date": "2027-01-01",
+  "last_updated_utc": "2027-01-02T13:16:30Z",
+  "today_aft_date": "2027-01-02",
   "completed_slots": {
     "youtube": {
       "date_aft": "2026-12-31",
@@ -26,10 +26,11 @@
       "has_cover": true
     },
     "telegram": {
-      "date_aft": "2027-01-01",
-      "utc": "2027-01-01T12:08:25Z",
-      "url": "https://t.me/alphahubdesk/31",
-      "design": "v3.4_option_b_bento_locked_html_1_2_1_buttons"
+      "date_aft": "2027-01-02",
+      "utc": "2027-01-02T13:09:42Z",
+      "url": "https://t.me/alphahubdesk/32",
+      "design": "v3.4_option_b_vs_duel_locked_html",
+      "unpinned_rule_active": true
     },
     "bluesky": {
       "date_aft": "2027-01-01",
@@ -74,12 +75,12 @@
       "design": "v3.3_option_b_npm_leaderboard"
     },
     "lens_nexusprime": {
-      "date_aft": "2026-12-31",
-      "utc": "2026-12-31T13:00:12Z",
-      "url": "https://hey.xyz/posts/3a1wm3x3yyv0qvajbnk",
-      "comment_url": "https://hey.xyz/posts/xwhz5w54jbvgkrcaqm",
-      "comment_target": "@ff1-1541243977 (2vfzsg70jrdag1p4n51)",
-      "design": "v3.3_option_b_locked"
+      "date_aft": "2027-01-02",
+      "utc": "2027-01-02T13:09:28Z",
+      "url": "https://hey.xyz/posts/edh2j41p75tn3dybpx",
+      "comment_url": "https://hey.xyz/posts/1gxqd073bm6keace32q",
+      "comment_target": "@realsinatra (3dxm43xc1k43znt7t3r)",
+      "design": "v3.4_option_b_svg_spike_ice_blue"
     },
     "lens_alphaairdrops": {
       "date_aft": "2027-01-01",
@@ -157,12 +158,27 @@
         "defitap.bsky.social": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n62lffifph2n",
         "chovyfu.bsky.social": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n62lffnzcz2q"
       }
+    },
+    "bluesky_comment_reply": {
+      "date_aft": "2027-01-02",
+      "utc": "2027-01-02T13:09:45Z",
+      "target": "goflau.bsky.social",
+      "url": "https://bsky.app/profile/alphahubdesk.bsky.social/post/3n64rwbclpv2c"
     }
   },
-  "last_any_lens_post_utc": "2027-01-01T16:07:19Z",
-  "notes": "Session 2 (2027-01-01 Fri 20:36 AFT) complete: Lens @whaleradar_hq Option B diverging 7d flow + real outbound comment on @realsinatra (Brazil Resolution 584) + 4 genuine zero-link Bluesky human replies (goflau, cryptodarklordgr, defitap, chovyfu). Skipped duplicate root posts on Telegram (#31), YT (4 live), Bluesky (06:27Z live), and Dev.to (Friday). Next session: Tomorrow Sat 2027-01-02 Session 1 (16:30-17:30 AFT / 4:30-5:30 PM) \u2014 next Lens: @nexusprime.",
+  "last_any_lens_post_utc": "2027-01-02T13:09:28Z",
+  "notes": "Session 1 (2027-01-02 Sat 17:36 AFT) complete: Telegram #32 (Option B + locked HTML), Lens @nexusprime (Option B ON RRP 37.1x SVG spike + real comment on @realsinatra), Bluesky genuine follow-up reply to @goflau.bsky.social, and Short #011 fully rendered & staged on Grove (Composio shared YouTube project hit HTTP 429 video_insert daily limit \u2014 ready to retry after reset or upload directly from phone). Next session: Session 2 tonight Sat 2027-01-02 20:30-21:00 AFT (Bluesky 1 + peer replies + Lens @signalmatrix).",
   "design_standard": "PLAYBOOK v3.3 LOCKED FOREVER \u00b7 Option B (Space Grotesk + Inter + JetBrains Mono, Chromium 2x Retina) + Verbatim Telegram HTML Blockquote/Mono Template",
   "scheduled_youtube_queue": [],
   "youtube_daily_target": 4,
-  "schedule_standard": "PLAYBOOK v3.4 LOCKED \u00b7 2 Sessions/Day (16:30-17:30 AFT & 20:00-21:00 AFT) \u00b7 1 post/channel/day \u00b7 2 rotating Lens/day (>=3h gap) \u00b7 Dev.to Tue/Wed/Thu \u00b7 90-day calm experiment"
+  "schedule_standard": "PLAYBOOK v3.4 LOCKED \u00b7 2 Sessions/Day (16:30-17:30 AFT & 20:00-21:00 AFT) \u00b7 1 post/channel/day \u00b7 2 rotating Lens/day (>=3h gap) \u00b7 Dev.to Tue/Wed/Thu \u00b7 90-day calm experiment",
+  "pending_short_011": {
+    "title": "Fear Hit 12 \u2014 Yet Traders Still Pay +11% to Hold BTC #Shorts",
+    "status": "rendered_and_staged_waiting_composio_yt_quota",
+    "error": "HTTP 429 defaultVideoInsertPerDayPerProject on shared Composio project 1068312718386",
+    "mp4_url": "https://api.grove.storage/ebbb6ec1159e2319968fb5036044d7d37c0044c92e691cb489aacfce66cd37ef",
+    "thumb_url": "https://api.grove.storage/0c8c0ea818e85b4efdb140786e4f1d5aaf1e680a39410fb788da4180d5b6efaa",
+    "duration_sec": 36.07,
+    "playlist_id": "PLadGIrXIz8Lo"
+  }
 }
